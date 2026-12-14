@@ -1,0 +1,8 @@
+[anonymous]:thmDecl retractionKerCotangentToTensorEquivSection._proof_19: lean4lean took 1666
+[anonymous]:thmDecl retractionKerCotangentToTensorEquivSection._proof_20: lean4lean took 1995
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_1: lean4lean took 4396
+[anonymous]:thmDecl KaehlerDifferential.mvPolynomialEquiv._proof_2: lean4lean took 4968
+[anonymous]:thmDecl _private.Mathlib.RingTheory.AdicCompletion.AsTensorProduct.0.AdicCompletion.piEquivOfFintype_comp_ofTensorProduct_eq: lean4lean took 2022
+[anonymous]:thmDecl _private.Mathlib.RingTheory.AdicCompletion.AsTensorProduct.0.AdicCompletion.ofTensorProduct_eq: lean4lean took 1406
+[anonymous]:thmDecl AdicCompletion.ofTensorProduct_comp_ofTensorProductInvOfPiFintype: lean4lean took 1058
+checked 77505 declarations

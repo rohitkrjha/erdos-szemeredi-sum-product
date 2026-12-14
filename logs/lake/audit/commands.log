@@ -1,0 +1,8 @@
+2026-12-14T13:50:09Z exit 0 lean --version
+2026-12-14T13:52:34Z exit 0 lake --no-cache --no-ansi build IndependentResults +CrossingProof.PanelCompression +CrossingProof.NumericalHost +VerifiedNonTree +FourPointCondition
+2026-12-14T13:53:11Z exit 0 lake --no-cache --no-ansi --no-build build IndependentResults +CrossingProof.PanelCompression +CrossingProof.NumericalHost +VerifiedNonTree +FourPointCondition
+2026-12-14T13:53:29Z exit 0 lake --no-cache --no-ansi env lean -j1 ../scripts/Statements.lean
+2026-12-14T13:53:41Z exit 0 lake --no-cache --no-ansi env lean -j1 ../scripts/Axioms.lean
+2026-12-14T13:53:48Z exit 0 lake --no-cache --no-ansi env lean -j1 ../scripts/AdditionalAxioms.lean
+2026-12-14T13:56:11Z exit 0 lake --no-cache --no-ansi env lean -j1 --run ../scripts/CompiledImports.lean --replay
+2026-12-14T13:56:40Z exit 0 lake --no-cache --no-ansi env lean -j1 --run ../scripts/CompiledImports.lean --replay --supplements

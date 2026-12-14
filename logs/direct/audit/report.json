@@ -1,0 +1,215 @@
+{
+  "additional_axioms": {
+    "Ledger.four_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SumProductProof.Host.Fast.joint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SumProductProof.Host.Fast.three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SumProductProof.Kit.assembly": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SumProductProof.Scale.host_powers": [
+      "propext"
+    ],
+    "SumProductProof.panel_compression": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "axioms": {
+    "DirectResults.bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectResults.short_lists": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectResults.sparse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentResults.bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentResults.erdos_szemeredi": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentResults.integers": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentResults.iterated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "IndependentResults.mixed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Ledger.Least.calibrated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Ledger.NonTree.source": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Ledger.nonTree_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Ledger.real_test_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Ledger.trace_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SumProductProof.no_crossing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "source_independent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "compiler": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+  "empty_build_at_invocation": false,
+  "finish_utc": "2026-12-14T13:06:45Z",
+  "forbidden_modules": 0,
+  "forbidden_source_constructs": 0,
+  "full_import_closure": 11848,
+  "input_digest": "f708cb2b0108633fb5996e77ecee6dfc20be0691f570a4a0269d28c7c48cf5f2",
+  "kernel_replay_requested": false,
+  "local_sources_checked": 1116,
+  "mode": "direct",
+  "proof_walks": {
+    "IndependentResults.erdos_szemeredi": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "constants_visited": 79264,
+      "steps_found": [
+        "DirectResults.bounds",
+        "DirectResults.short_lists",
+        "DirectResults.sparse",
+        "IndependentResults.bounds",
+        "Ledger.Least.calibrated",
+        "Ledger.NonTree.source",
+        "Ledger.nonTree_independent",
+        "Ledger.real_test_independent",
+        "Ledger.trace_transfer",
+        "SumProductProof.no_crossing",
+        "source_independent"
+      ]
+    },
+    "IndependentResults.integers": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "constants_visited": 79264,
+      "steps_found": [
+        "DirectResults.bounds",
+        "DirectResults.short_lists",
+        "DirectResults.sparse",
+        "IndependentResults.bounds",
+        "Ledger.Least.calibrated",
+        "Ledger.NonTree.source",
+        "Ledger.nonTree_independent",
+        "Ledger.real_test_independent",
+        "Ledger.trace_transfer",
+        "SumProductProof.no_crossing",
+        "source_independent"
+      ]
+    },
+    "IndependentResults.iterated": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "constants_visited": 79264,
+      "steps_found": [
+        "DirectResults.bounds",
+        "DirectResults.short_lists",
+        "DirectResults.sparse",
+        "IndependentResults.bounds",
+        "Ledger.Least.calibrated",
+        "Ledger.NonTree.source",
+        "Ledger.nonTree_independent",
+        "Ledger.real_test_independent",
+        "Ledger.trace_transfer",
+        "SumProductProof.no_crossing",
+        "source_independent"
+      ]
+    },
+    "IndependentResults.mixed": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "constants_visited": 79264,
+      "steps_found": [
+        "DirectResults.bounds",
+        "DirectResults.short_lists",
+        "DirectResults.sparse",
+        "IndependentResults.bounds",
+        "Ledger.Least.calibrated",
+        "Ledger.NonTree.source",
+        "Ledger.nonTree_independent",
+        "Ledger.real_test_independent",
+        "Ledger.trace_transfer",
+        "SumProductProof.no_crossing",
+        "source_independent"
+      ]
+    }
+  },
+  "reachable_project_modules": 1104,
+  "source_compiled_match": true,
+  "start_utc": "2026-12-14T13:05:15Z",
+  "status": "PASS WITHOUT REPLAY",
+  "types_checked": [
+    "IndependentResults.mixed",
+    "IndependentResults.iterated",
+    "IndependentResults.integers",
+    "IndependentResults.erdos_szemeredi"
+  ]
+}

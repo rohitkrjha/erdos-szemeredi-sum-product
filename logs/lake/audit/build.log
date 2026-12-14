@@ -1,0 +1,13 @@
+✔ [9793/10040] Built CrossingProof.RecordFields (27s)
+✔ [9794/10040] Built CrossingProof.RealWidth (27s)
+✔ [9795/10040] Built CrossingProof.AssemblyProperties (27s)
+✔ [9825/10040] Built FourPointCondition (27s)
+✔ [10033/10040] Built FourPointWitness (29s)
+✔ [10034/10040] Built CrossingProof.NumericalHost (24s)
+✔ [10035/10040] Built CrossingProof.RecordWidth (27s)
+✔ [10036/10040] Built CrossingProof.AcceptedCodes (31s)
+✔ [10037/10040] Built NormalizedFour (29s)
+✔ [10038/10040] Built VerifiedNonTree (15s)
+✔ [10039/10040] Built CrossingProof.FamilyEstimate (23s)
+✔ [10040/10040] Built CrossingProof.PanelCompression (15s)
+Build completed successfully (10040 jobs).

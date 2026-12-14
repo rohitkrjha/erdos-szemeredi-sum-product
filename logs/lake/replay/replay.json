@@ -1,0 +1,24 @@
+{
+  "base_modules": 10744,
+  "declarations": 15281,
+  "distinct": 15239,
+  "input_digest": "f708cb2b0108633fb5996e77ecee6dfc20be0691f570a4a0269d28c7c48cf5f2",
+  "modules_checked": 1116,
+  "primary_distinct": 15121,
+  "repeated": 42,
+  "repeated_with_different_body": 0,
+  "status": "PASS",
+  "supplement_distinct": 118,
+  "verified_theorems": [
+    "SumProductProof.no_crossing",
+    "Ledger.nonTree_independent",
+    "source_independent",
+    "IndependentResults.mixed",
+    "IndependentResults.iterated",
+    "IndependentResults.integers",
+    "IndependentResults.erdos_szemeredi",
+    "SumProductProof.panel_compression",
+    "SumProductProof.Host.Fast.joint",
+    "Ledger.four_independent"
+  ]
+}

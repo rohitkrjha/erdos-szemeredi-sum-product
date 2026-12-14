@@ -1,0 +1,42 @@
+IndependentResults.mixed (d : ℕ) (ε : ℝ) :
+  0 < ε →
+    ∃ N₀,
+      2 ≤ N₀ ∧
+        ∀ (F : Type) [inst : Field F] [inst_1 : NumberField F],
+          finrank ℚ F ≤ d →
+            ∀ (A B C : Finset F) (N : ℝ),
+              ↑N₀ ≤ N →
+                (A.erase 0).Nonempty →
+                  B.Nonempty →
+                    (C.erase 0).Nonempty →
+                      ↑(#A) ≤ N →
+                        ↑(#B) ≤ N →
+                          ↑(#C) ≤ N → ↑(#A) * ↑(#B) * N ^ (-ε) < ↑(#(A + B)) ∨ ↑(#A) * ↑(#C) * N ^ (-ε) < ↑(#(A * C))
+IndependentResults.iterated (d h : ℕ) :
+  2 ≤ h →
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∃ c,
+          0 < c ∧
+            ∀ (F : Type) [inst : Field F] [inst_1 : NumberField F],
+              finrank ℚ F ≤ d →
+                ∀ (A : Finset F),
+                  A.Nonempty →
+                    ↑(#A) ^ (↑h - ε) ≤
+                      ↑c *
+                        max ↑(#(ErdosSzemeredi.Corollaries.SumProduct.sums h A))
+                          ↑(#(ErdosSzemeredi.Corollaries.SumProduct.prods h A))
+IndependentResults.integers (ε : ℝ) :
+  0 < ε →
+    ∃ N₀,
+      2 ≤ N₀ ∧
+        ∀ (A B C : Finset ℤ) (N : ℝ),
+          ↑N₀ ≤ N →
+            (A.erase 0).Nonempty →
+              B.Nonempty →
+                (C.erase 0).Nonempty →
+                  ↑(#A) ≤ N →
+                    ↑(#B) ≤ N →
+                      ↑(#C) ≤ N → ↑(#A) * ↑(#B) * N ^ (-ε) < ↑(#(A + B)) ∨ ↑(#A) * ↑(#C) * N ^ (-ε) < ↑(#(A * C))
+IndependentResults.erdos_szemeredi (ε : ℝ) :
+  0 < ε → ∃ N₀, ∀ (A : Finset ℤ), N₀ ≤ #A → ↑(#A) ^ (2 - ε) < max ↑(#(A + A)) ↑(#(A * A))

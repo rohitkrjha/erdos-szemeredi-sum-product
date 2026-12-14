@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using the results or formal proofs."
+type: software
+title: "A proof of the Erdős–Szemerédi sum-product conjecture — Lean formalization"
+authors:
+  - family-names: Jha
+    given-names: Rohit Kumar
+version: "1.0.0"
+license: Apache-2.0
+keywords:
+  - Erdős–Szemerédi sum-product conjecture
+  - sum-product estimates
+  - number fields
+  - additive combinatorics
+  - Lean
+  - formal verification
+preferred-citation:
+  type: unpublished
+  title: "A proof of the Erdős–Szemerédi sum-product conjecture"
+  authors:
+    - family-names: Jha
+      given-names: Rohit Kumar
+  year: 2026
+  month: 12
+  notes: "Preprint with accompanying Lean formalization"

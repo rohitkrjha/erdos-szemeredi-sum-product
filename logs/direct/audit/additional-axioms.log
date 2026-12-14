@@ -1,0 +1,6 @@
+'SumProductProof.Kit.assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumProductProof.panel_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumProductProof.Scale.host_powers' depends on axioms: [propext]
+'SumProductProof.Host.Fast.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SumProductProof.Host.Fast.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ledger.four_independent' depends on axioms: [propext, Classical.choice, Quot.sound]

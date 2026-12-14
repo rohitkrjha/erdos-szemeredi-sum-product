@@ -1,0 +1,945 @@
+chapter	result	label	role	declaration	module	source
+1	1.1	th:integer	theorem	IndependentResults.erdos_szemeredi	IndependentResults	lean/IndependentResults.lean
+1	1.2	th:mixed	theorem	IndependentResults.mixed	IndependentResults	lean/IndependentResults.lean
+1	1.3	th:many	theorem	IndependentResults.iterated	IndependentResults	lean/IndependentResults.lean
+1	1.4	th:integers	corollary	IndependentResults.integers	IndependentResults	lean/IndependentResults.lean
+1		ch:main	text	RealSumProduct.floors	RealSumProduct	lean/RealSumProduct.lean
+1		ch:main	text	RealSumProduct.mixed	RealSumProduct	lean/RealSumProduct.lean
+1		ch:main	text	MixedIterations.mixed_steps	MixedIterations	lean/MixedIterations.lean
+1		ch:main	text	MixedIterations.many_of_mixed	MixedIterations	lean/MixedIterations.lean
+1		ch:main	text	RealSumProduct.iterated	RealSumProduct	lean/RealSumProduct.lean
+1		ch:main	text	RealSumProduct.integers	RealSumProduct	lean/RealSumProduct.lean
+1		ch:main	text	RealSumProduct.classical_bound	RealSumProduct	lean/RealSumProduct.lean
+2	2.1	lc:thm:lists	theorem	DirectResults.short_lists	BoardDirectResults	lean/BoardDirectResults.lean
+2	2.1	lc:thm:lists	theorem	source_independent	IndependentSource	lean/IndependentSource.lean
+2	2.2	ap:partition	lemma	RectanglePartitions.divide	RectanglePartitions	lean/RectanglePartitions.lean
+2	2.3	ap:align	lemma	FiniteScales.no_mismatch	FiniteScales	lean/FiniteScales.lean
+2	2.3	ap:align	lemma	InfiniteScales.no_mismatch	InfiniteScales	lean/InfiniteScales.lean
+2	2.3	ap:align	lemma	ComparisonEngine.align	ComparisonEngine	lean/ComparisonEngine.lean
+2	2.4	ap:addresses	lemma	FiniteScales.finite_lists	FiniteScales	lean/FiniteScales.lean
+2	2.4	ap:addresses	lemma	InfiniteScales.arch_lists	InfiniteScales	lean/InfiniteScales.lean
+2	2.5	ap:first	lemma	LocalRefinement.initial	LocalRefinement	lean/LocalRefinement.lean
+2	2.5	ap:first	lemma	RetainedEntropy.surviving	RetainedEntropy	lean/RetainedEntropy.lean
+2	2.5	ap:first	lemma	LocalRefinement.Addresses.refine	LocalRefinement	lean/LocalRefinement.lean
+2	2.6	ap:histories	lemma	FiniteInformation.separate_histories	FiniteInformation	lean/FiniteInformation.lean
+2	2.6	ap:histories	lemma	ProductPosterior.positive_vol	ProductPosterior	lean/ProductPosterior.lean
+2	2.7	ap:tails	lemma	TailCoding.two_trits	TailCoding	lean/TailCoding.lean
+2	2.7	ap:tails	lemma	TailContraction.penalty_sum	TailContraction	lean/TailContraction.lean
+2	2.7	ap:tails	lemma	TailContraction.contraction	TailContraction	lean/TailContraction.lean
+2	2.7	ap:tails	lemma	TailContraction.moment_of_quantile	TailContraction	lean/TailContraction.lean
+2	2.8	ap:variation	lemma	TailPosterior.separation	TailPosterior	lean/TailPosterior.lean
+2	2.8	ap:variation	lemma	TailPosterior.at_quantile	TailPosterior	lean/TailPosterior.lean
+2	2.8	ap:variation	lemma	SeparateHistories.product_scale	SeparateHistories	lean/SeparateHistories.lean
+2	2.9	ap:main	proposition	ListsToMixed.choose_budget	ListsToMixed	lean/ListsToMixed.lean
+2	2.9	ap:main	proposition	LocalRefinement.choose_setup	LocalRefinement	lean/LocalRefinement.lean
+2	2.9	ap:main	proposition	ProductPosterior.from_failure	ProductPosterior	lean/ProductPosterior.lean
+2	2.9	ap:main	proposition	WeightedPlaces.extract	WeightedPlaces	lean/WeightedPlaces.lean
+2	2.9	ap:main	proposition	ResidueSupport.extract_lists	ResidueSupport	lean/ResidueSupport.lean
+2	2.10	lc:cor:sp	corollary	ListsToMixed.for_exponent	ListsToMixed	lean/ListsToMixed.lean
+2	2.10	lc:cor:sp	corollary	ListsToMixed.asymptotic_mixed	ListsToMixed	lean/ListsToMixed.lean
+2	2.10	lc:cor:sp	corollary	DirectResults.bounds	BoardDirectResults	lean/BoardDirectResults.lean
+2		ch:ap	text	ResidueSupport.Lists	ResidueSupport	lean/ResidueSupport.lean
+2		ch:ap	text	ListsToMixed.Short	ListsToMixed	lean/ListsToMixed.lean
+2		ch:ap	text	ProductPosterior.scarcity_of_failure	ProductPosterior	lean/ProductPosterior.lean
+2		ch:ap	text	FiniteInformation.info	FiniteInformation	lean/FiniteInformation.lean
+2		ch:ap	text	FiniteInformation.vol	FiniteInformation	lean/FiniteInformation.lean
+2		ch:ap	text	RectanglePartitions.Hard.exclude	RectanglePartitions	lean/RectanglePartitions.lean
+2		ch:ap	text	ArchimedeanLabels.parent_cover	ArchimedeanLabels	lean/ArchimedeanLabels.lean
+2		ch:ap	text	ArchimedeanLabels.eight_labels	ArchimedeanLabels	lean/ArchimedeanLabels.lean
+2		ch:ap	text	ArchimedeanLabels.far_forces_ratio	ArchimedeanLabels	lean/ArchimedeanLabels.lean
+2		ch:ap	text	ArchimedeanLabels.exceptional_eight	ArchimedeanLabels	lean/ArchimedeanLabels.lean
+2		ch:ap	text	TailCoding.conditional_prediction	TailCoding	lean/TailCoding.lean
+3	3.1	lc:coordinates	lemma	SmallBasis.make_frame	SmallBasis	lean/SmallBasis.lean
+3	3.1	lc:coordinates	lemma	BoundedHeight.bounded	BoundedHeight	lean/BoundedHeight.lean
+3	3.1	lc:coordinates	lemma	IntegerRows.one_row	IntegerRows	lean/IntegerRows.lean
+3	3.2	lc:lem:grid	lemma	PolynomialSamples.thin	PolynomialSamples	lean/PolynomialSamples.lean
+3	3.2	lc:lem:grid	lemma	SampleTangents.tangent	SampleTangents	lean/SampleTangents.lean
+3	3.2	lc:lem:grid	lemma	TransformedGrid.merge	TransformedGrid	lean/TransformedGrid.lean
+3	3.2	lc:lem:grid	lemma	TransformedGrid.large_tests	TransformedGrid	lean/TransformedGrid.lean
+3	3.3	lc:lem:scale	lemma	ScaledRows.row_tests	ScaledRows	lean/ScaledRows.lean
+3	3.3	lc:lem:scale	lemma	ScaledRows.power	ScaledRows	lean/ScaledRows.lean
+3	3.4	lc:scheme	lemma	IntegralContacts.clean	IntegralContacts	lean/IntegralContacts.lean
+3	3.4	lc:scheme	lemma	IntegralContacts.combine	IntegralContacts	lean/IntegralContacts.lean
+3	3.4	lc:scheme	lemma	ModularProjection.project	ModularProjection	lean/ModularProjection.lean
+3	3.4	lc:scheme	lemma	PatternModuli.make_scheme	PatternModuli	lean/PatternModuli.lean
+3	3.4	lc:scheme	lemma	IntegerRows.strong_rows	IntegerRows	lean/IntegerRows.lean
+3	3.5	lc:rich	proposition	FreeRows.rich	FreeRows	lean/FreeRows.lean
+3	3.5	lc:rich	proposition	SpacedRows.get	SpacedRows	lean/SpacedRows.lean
+3	3.5	lc:rich	proposition	SpacedRows.finite	SpacedRows	lean/SpacedRows.lean
+3	3.6	lc:wittweight	lemma	WittGrading.Gr.add	WittGrading	lean/WittGrading.lean
+3	3.6	lc:wittweight	lemma	WittGrading.Gr.sub	WittGrading	lean/WittGrading.lean
+3	3.6	lc:wittweight	lemma	WittGrading.Gr.mul	WittGrading	lean/WittGrading.lean
+3	3.6	lc:wittweight	lemma	WittTools.nil	WittTools	lean/WittTools.lean
+3	3.6	lc:wittweight	lemma	WittTools.divisor	WittTools	lean/WittTools.lean
+3	3.7	lc:gridcount	lemma	EnergySample.moment	EnergySample	lean/EnergySample.lean
+3	3.7	lc:gridcount	lemma	SlotCounts.mostly_regular	SlotCounts	lean/SlotCounts.lean
+3	3.7	lc:gridcount	lemma	MonomialGrid.data	MonomialGrid	lean/MonomialGrid.lean
+3	3.8	lc:aux	lemma	PivotChart.feasible	PivotChart	lean/PivotChart.lean
+3	3.8	lc:aux	lemma	PivotEnergy.find_one	PivotEnergy	lean/PivotEnergy.lean
+3	3.8	lc:aux	lemma	PivotSolve.restore	PivotSolve	lean/PivotSolve.lean
+3	3.8	lc:aux	lemma	UniversalResidues.all_residues	UniversalResidues	lean/UniversalResidues.lean
+3	3.8	lc:aux	lemma	UniversalResidues.uniform_auxiliary	UniversalResidues	lean/UniversalResidues.lean
+3	3.9	lc:jet	lemma	JetBounds.jet_commute	JetBounds	lean/JetBounds.lean
+3	3.9	lc:jet	lemma	JetBounds.jet_bound	JetBounds	lean/JetBounds.lean
+3	3.9	lc:jet	lemma	JetBounds.High.jet	JetBounds	lean/JetBounds.lean
+3	3.9	lc:jet	lemma	ResidueJets.jet_energy	ResidueJets	lean/ResidueJets.lean
+3	3.9	lc:jet	lemma	WittTangents.advance	WittTangents	lean/WittTangents.lean
+3	3.9	lc:jet	lemma	ResidueJets.uniform_jet	ResidueJets	lean/ResidueJets.lean
+3	3.10	lc:lem:projection	lemma	QuotientStep.Leibniz.nonzero	QuotientStep	lean/QuotientStep.lean
+3	3.10	lc:lem:projection	lemma	JetElimination.remove_level	JetElimination	lean/JetElimination.lean
+3	3.10	lc:lem:projection	lemma	JetElimination.remove_base	JetElimination	lean/JetElimination.lean
+3	3.10	lc:lem:projection	lemma	RootJets.root	RootJets	lean/RootJets.lean
+3	3.10	lc:lem:projection	lemma	JetProjection.descend	JetProjection	lean/JetProjection.lean
+3	3.10	lc:lem:projection	lemma	JetProjection.project	JetProjection	lean/JetProjection.lean
+3	3.11	lc:fixed	proposition	ModularTests.transfer	ModularTests	lean/ModularTests.lean
+3	3.11	lc:fixed	proposition	LabelSelection.select	LabelSelection	lean/LabelSelection.lean
+3	3.11	lc:fixed	proposition	LabelSelection.prepare	LabelSelection	lean/LabelSelection.lean
+3	3.11	lc:fixed	proposition	SpacedRows.collect	SpacedRows	lean/SpacedRows.lean
+3	3.12	lc:separate	lemma	IntegralExpressions.pattern	IntegralExpressions	lean/IntegralExpressions.lean
+3	3.12	lc:separate	lemma	PatternProbes.approximants	PatternProbes	lean/PatternProbes.lean
+3	3.12	lc:separate	lemma	BasePowers.separate	BasePowers	lean/BasePowers.lean
+3	3.12	lc:separate	lemma	PatternProbes.build	PatternProbes	lean/PatternProbes.lean
+3	3.13	lc:probes	proposition	ProbeSamples.dimensions	ProbeSamples	lean/ProbeSamples.lean
+3	3.13	lc:probes	proposition	ProbeSize.bound	ProbeSize	lean/ProbeSize.lean
+3	3.13	lc:probes	proposition	ProbeSize.divisibility	ProbeSize	lean/ProbeSize.lean
+3	3.13	lc:probes	proposition	MatrixSavings.saving'	MatrixSavings	lean/MatrixSavings.lean
+3	3.13	lc:probes	proposition	TaylorProbes.certify	TaylorProbes	lean/TaylorProbes.lean
+3	3.13	lc:probes	proposition	PatternProbes.from_core	PatternProbes	lean/PatternProbes.lean
+3	3.13	lc:probes	proposition	IntegerTests.tests	IntegerTests	lean/IntegerTests.lean
+3		ch:lc	text	IntegralTraces.cramer_bounds	IntegralTraces	lean/IntegralTraces.lean
+3		ch:lc	text	FrameVectors.field_tests	FrameVectors	lean/FrameVectors.lean
+3		ch:lc	text	UniversalResidues.Uniform	UniversalResidues	lean/UniversalResidues.lean
+3		ch:lc	text	IntegerDigits.encode	IntegerDigits	lean/IntegerDigits.lean
+3		ch:lc	text	IntegralExpressions.specialize_subst	IntegralExpressions	lean/IntegralExpressions.lean
+3		ch:lc	text	LocalInverse.inverse	LocalInverse	lean/LocalInverse.lean
+4	4.1	ea:bool	lemma	SignSwitch.definite	SignSwitch	lean/SignSwitch.lean
+4	4.1	ea:bool	lemma	BooleanPotential.potential	BooleanPotential	lean/BooleanPotential.lean
+4	4.1	ea:bool	lemma	BooleanRecurrence.build	BooleanRecurrence	lean/BooleanRecurrence.lean
+4	4.1	ea:bool	lemma	RepeatedRows.line	RepeatedRows	lean/RepeatedRows.lean
+4	4.2	ea:digit	lemma	Dilation.dilate	Dilation	lean/Dilation.lean
+4	4.2	ea:digit	lemma	LevelDiagonal.straighten	LevelDiagonal	lean/LevelDiagonal.lean
+4	4.2	ea:digit	lemma	LevelRetractions.build	LevelRetractions	lean/LevelRetractions.lean
+4	4.2	ea:digit	lemma	SignPolarization.systems	SignPolarization	lean/SignPolarization.lean
+4	4.3	ea:dist	lemma	DistributionBasis.constants	DistributionBasis	lean/DistributionBasis.lean
+4	4.3	ea:dist	lemma	WittDual.full	WittDual	lean/WittDual.lean
+4	4.3	ea:dist	lemma	WittDual.dual_full	WittDual	lean/WittDual.lean
+4	4.3	ea:dist	lemma	WittEncoding.first_image	WittEncoding	lean/WittEncoding.lean
+4	4.3	ea:dist	lemma	EncodedTests.symbols	EncodedTests	lean/EncodedTests.lean
+4	4.4	ea:polar	proposition	WittEquivariance.equivariant	WittEquivariance	lean/WittEquivariance.lean
+4	4.4	ea:polar	proposition	WittEquivariance.jet_ok	WittEquivariance	lean/WittEquivariance.lean
+4	4.4	ea:polar	proposition	ProbeConversion.convert_certificate	ProbeConversion	lean/ProbeConversion.lean
+4	4.4	ea:polar	proposition	SignPolarization.polarize	SignPolarization	lean/SignPolarization.lean
+4	4.5	ea:action	lemma	WittChart.invariant	WittChart	lean/WittChart.lean
+4	4.5	ea:action	lemma	WittChart.project_chart	WittChart	lean/WittChart.lean
+4	4.5	ea:action	lemma	WittChart.replace	WittChart	lean/WittChart.lean
+4	4.5	ea:action	lemma	ChartMaps.recover	ChartMaps	lean/ChartMaps.lean
+4	4.5	ea:action	lemma	ChartTriangle.triangular	ChartTriangle	lean/ChartTriangle.lean
+4	4.6	ea:packet	lemma	ChartSections.sections	ChartSections	lean/ChartSections.lean
+4	4.6	ea:packet	lemma	ChartIndex.compare	ChartIndex	lean/ChartIndex.lean
+4	4.6	ea:packet	lemma	ChartIndex.removable	ChartIndex	lean/ChartIndex.lean
+4	4.6	ea:packet	lemma	PacketParameters.polynomial	PacketParameters	lean/PacketParameters.lean
+4	4.7	ea:decoder	proposition	ChartChannels.intertwine	ChartChannels	lean/ChartChannels.lean
+4	4.7	ea:decoder	proposition	ChartChannels.all_orders	ChartChannels	lean/ChartChannels.lean
+4	4.7	ea:decoder	proposition	ChartTests.reading_zero	ChartTests	lean/ChartTests.lean
+4	4.7	ea:decoder	proposition	DecodingMatrices.decoder	DecodingMatrices	lean/DecodingMatrices.lean
+4	4.8	ea:line	lemma	ChartMaps.perturb	ChartMaps	lean/ChartMaps.lean
+4	4.8	ea:line	lemma	ChartExpansion.high	ChartExpansion	lean/ChartExpansion.lean
+4	4.8	ea:line	lemma	SectionLines.inside	SectionLines	lean/SectionLines.lean
+4	4.8	ea:line	lemma	CartierLines.compress	CartierLines	lean/CartierLines.lean
+4	4.8	ea:line	lemma	SectionLines.extension	SectionLines	lean/SectionLines.lean
+4	4.8	ea:line	lemma	ChartIndex.smooth	ChartIndex	lean/ChartIndex.lean
+4	4.9	ea:hermite	lemma	JetRecurrence.interpolate	JetRecurrence	lean/JetRecurrence.lean
+4	4.9	ea:hermite	lemma	JetRecurrence.uniform	JetRecurrence	lean/JetRecurrence.lean
+4	4.9	ea:hermite	lemma	JetTranslation.commute	JetTranslation	lean/JetTranslation.lean
+4	4.9	ea:hermite	lemma	JetTranslation.upper	JetTranslation	lean/JetTranslation.lean
+4	4.9	ea:hermite	lemma	JetTranslation.inverse_int	JetTranslation	lean/JetTranslation.lean
+4	4.9	ea:hermite	lemma	JetHeights.pay	JetHeights	lean/JetHeights.lean
+4	4.10	ea:sample	proposition	PolynomialVectors.independent	PolynomialVectors	lean/PolynomialVectors.lean
+4	4.10	ea:sample	proposition	PolynomialVectors.apply_nodes	PolynomialVectors	lean/PolynomialVectors.lean
+4	4.10	ea:sample	proposition	SmoothSections.sample	SmoothSections	lean/SmoothSections.lean
+4	4.10	ea:sample	proposition	JetTranslation.det	JetTranslation	lean/JetTranslation.lean
+4	4.11	ea:compose	lemma	ArrayActions.split_error	ArrayActions	lean/ArrayActions.lean
+4	4.11	ea:compose	lemma	SectionRoutes.concatenate	SectionRoutes	lean/SectionRoutes.lean
+4	4.11	ea:compose	lemma	SectionRoutes.direct_sum	SectionRoutes	lean/SectionRoutes.lean
+4	4.11	ea:compose	lemma	SectionRoutes.pairing	SectionRoutes	lean/SectionRoutes.lean
+4	4.11	ea:compose	lemma	UniformLists.align	RouteUniformLists	lean/RouteUniformLists.lean
+4	4.11	ea:compose	lemma	UniformLists.extend	RouteUniformLists	lean/RouteUniformLists.lean
+4	4.11	ea:compose	lemma	UniformLists.compose	RouteUniformLists	lean/RouteUniformLists.lean
+4	4.12	ea:box	lemma	SubsetWords.digit	SubsetWords	lean/SubsetWords.lean
+4	4.12	ea:box	lemma	SubsetWords.reach	SubsetWords	lean/SubsetWords.lean
+4	4.12	ea:box	lemma	SubsetBounds.path_bound	SubsetBounds	lean/SubsetBounds.lean
+4	4.12	ea:box	lemma	SubsetBounds.conjugate	SubsetBounds	lean/SubsetBounds.lean
+4	4.12	ea:box	lemma	SubsetBox.narrow	SubsetBox	lean/SubsetBox.lean
+4	4.12	ea:box	lemma	IntegerMasks.translate	IntegerMasks	lean/IntegerMasks.lean
+4	4.12	ea:box	lemma	SubsetBox.expanded_step	SubsetBox	lean/SubsetBox.lean
+4	4.12	ea:box	lemma	SubsetBox.from_small	SubsetBox	lean/SubsetBox.lean
+4	4.13	ea:expand	proposition	DyadicPlan.enter	DyadicPlan	lean/DyadicPlan.lean
+4	4.13	ea:expand	proposition	DyadicPlan.follow	DyadicPlan	lean/DyadicPlan.lean
+4	4.13	ea:expand	proposition	RouteMoves.compare	RouteMoves	lean/RouteMoves.lean
+4	4.13	ea:expand	proposition	RouteMoves.across	RouteMoves	lean/RouteMoves.lean
+4	4.13	ea:expand	proposition	MaskExpansion.expand	MaskExpansion	lean/MaskExpansion.lean
+4	4.13	ea:expand	proposition	MaskExpansion.cycles	MaskExpansion	lean/MaskExpansion.lean
+4	4.13	ea:expand	proposition	JetHeights.total_fee	JetHeights	lean/JetHeights.lean
+4	4.13	ea:expand	proposition	HubRoutes.outward	HubRoutes	lean/HubRoutes.lean
+4	4.13	ea:expand	proposition	HubRoutes.admitted	HubRoutes	lean/HubRoutes.lean
+4	4.13	ea:expand	proposition	HubRoutes.round_trip	HubRoutes	lean/HubRoutes.lean
+4	4.14	ea:main	theorem	PacketHeights.board_exists	PacketHeights	lean/PacketHeights.lean
+4	4.14	ea:main	theorem	PacketHeights.prepare	PacketHeights	lean/PacketHeights.lean
+4	4.14	ea:main	theorem	CommonRoutes.finite_system	CommonRoutes	lean/CommonRoutes.lean
+4	4.14	ea:main	theorem	PacketGrowth.choose	PacketGrowth	lean/PacketGrowth.lean
+4	4.14	ea:main	theorem	PacketHeights.exact_fee	PacketHeights	lean/PacketHeights.lean
+4	4.14	ea:main	theorem	MatrixCoding.split	MatrixCoding	lean/MatrixCoding.lean
+4	4.14	ea:main	theorem	MatrixRoutes.split_bounds	MatrixRoutes	lean/MatrixRoutes.lean
+4	4.14	ea:main	theorem	PacketWitness.often	PacketWitness	lean/PacketWitness.lean
+4	4.14	ea:main	theorem	PacketAssembly.supply	PacketAssembly	lean/PacketAssembly.lean
+4		ch:ea	text	SubsetShift.push_add	SubsetShift	lean/SubsetShift.lean
+4		ch:ea	text	SubsetShift.middle_comm	SubsetShift	lean/SubsetShift.lean
+4		ch:ea	text	SubsetShift.bracket	SubsetShift	lean/SubsetShift.lean
+5	5.1	ar:pure	lemma	Ledger.Board.Pure.factors	LocalFactors	lean/LocalFactors.lean
+5	5.1	ar:pure	lemma	Ledger.Board.Pure.lift	LocalFactors	lean/LocalFactors.lean
+5	5.1	ar:pure	lemma	Ledger.Board.res_pull_mul	BoardKernel	lean/BoardKernel.lean
+5	5.1	ar:pure	lemma	Ledger.Board.Res.trans	KernelLaws	lean/KernelLaws.lean
+5	5.1	ar:pure	lemma	Ledger.Board.Res.tmul	KernelLaws	lean/KernelLaws.lean
+5	5.1	ar:pure	lemma	Ledger.Board.Res.pow	KernelLaws	lean/KernelLaws.lean
+5	5.2	ar:rational	lemma	Ledger.clearable	RationalValues	lean/RationalValues.lean
+5	5.2	ar:rational	lemma	Ledger.Clears.unique	RationalValues	lean/RationalValues.lean
+5	5.2	ar:rational	lemma	Ledger.Book.of_clear	RationalValues	lean/RationalValues.lean
+5	5.2	ar:rational	lemma	Ledger.Book.qscale	RationalRules	lean/RationalRules.lean
+5	5.2	ar:rational	lemma	Ledger.Book.qcontract	RationalKernels	lean/RationalKernels.lean
+5	5.2	ar:rational	lemma	Ledger.Book.qpair	RationalKernels	lean/RationalKernels.lean
+5	5.2	ar:rational	lemma	Ledger.Book.qpow	RationalRules	lean/RationalRules.lean
+5	5.3	ar:small	lemma	Ledger.Book.stability	OneDenominator	lean/OneDenominator.lean
+5	5.3	ar:small	lemma	Ledger.early_bound	WordParts	lean/WordParts.lean
+5	5.3	ar:small	lemma	Ledger.late_bound	WordParts	lean/WordParts.lean
+5	5.3	ar:small	lemma	Ledger.Tested.small	SmallRemainder	lean/SmallRemainder.lean
+5	5.4	ar:project	corollary	Ledger.Clears.integral	ClearSizes	lean/ClearSizes.lean
+5	5.4	ar:project	corollary	Ledger.Clears.size	ClearSizes	lean/ClearSizes.lean
+5	5.4	ar:project	corollary	Ledger.Tested.real_lift	MarkedEstimate	lean/MarkedEstimate.lean
+5	5.5	ar:mod	lemma	Ledger.divisibility	StrongCongruence	lean/StrongCongruence.lean
+5	5.5	ar:mod	lemma	Ledger.pay	StrongCongruence	lean/StrongCongruence.lean
+5	5.5	ar:mod	lemma	Ledger.Tested.congruence	LargeModulus	lean/LargeModulus.lean
+5	5.6	ar:calc	lemma	Ledger.Budget.product	IntegerSeries	lean/IntegerSeries.lean
+5	5.6	ar:calc	lemma	Ledger.Plain.move	IntegerSeries	lean/IntegerSeries.lean
+5	5.6	ar:calc	lemma	Ledger.Plain.add	SeriesAddition	lean/SeriesAddition.lean
+5	5.6	ar:calc	lemma	Ledger.Plain.root	SeriesPowers	lean/SeriesPowers.lean
+5	5.6	ar:calc	lemma	Ledger.Ride.add	WireAddition	lean/WireAddition.lean
+5	5.6	ar:calc	lemma	Ledger.Ride.root	WireRoots	lean/WireRoots.lean
+5	5.6	ar:calc	lemma	Ledger.Tight.root	ClosedBounds	lean/ClosedBounds.lean
+5	5.6	ar:calc	lemma	Ledger.Tight.sum	ClosedSum	lean/ClosedSum.lean
+5	5.6	ar:calc	lemma	Ledger.Lift.reduce	ResidueBounds	lean/ResidueBounds.lean
+5	5.6	ar:calc	lemma	Ledger.Lift.product	ResidueBounds	lean/ResidueBounds.lean
+5	5.6	ar:calc	lemma	Ledger.Lift.sum	ResidueBounds	lean/ResidueBounds.lean
+5	5.6	ar:calc	lemma	Ledger.Lift.move	ResidueBounds	lean/ResidueBounds.lean
+5	5.7	ar:exception	proposition	Ledger.Plain.approximation	SeriesCut	lean/SeriesCut.lean
+5	5.7	ar:exception	proposition	Ledger.Plain.combine_primes	PrimeMass	lean/PrimeMass.lean
+5	5.7	ar:exception	proposition	Ledger.Tested.mass	PrimeMass	lean/PrimeMass.lean
+5	5.7	ar:exception	proposition	Ledger.Ride.common_direction	CommonWires	lean/CommonWires.lean
+5	5.7	ar:exception	proposition	Ledger.Parallel.double	ParallelDoubling	lean/ParallelDoubling.lean
+5	5.7	ar:exception	proposition	Ledger.Receives.amplify	DirectionMass	lean/DirectionMass.lean
+5	5.7	ar:exception	proposition	Ledger.Mass.insert	DirectionMass	lean/DirectionMass.lean
+5	5.7	ar:exception	proposition	Ledger.Tested.pad_bound	PaddedMass	lean/PaddedMass.lean
+5	5.7	ar:exception	proposition	Ledger.Tested.exceptions	ExceptionalPrimes	lean/ExceptionalPrimes.lean
+5	5.7	ar:exception	proposition	Ledger.Tested.available	ExceptionalPrimes	lean/ExceptionalPrimes.lean
+5	5.8	ar:change	lemma	Ledger.Book.pure_free	VisibleErrors	lean/VisibleErrors.lean
+5	5.8	ar:change	lemma	Ledger.Book.card	VisibleErrors	lean/VisibleErrors.lean
+5	5.8	ar:change	lemma	Ledger.Plain.divisible	VisibleErrors	lean/VisibleErrors.lean
+5	5.8	ar:change	lemma	Ledger.Lift.change	LedgerComparison	lean/LedgerComparison.lean
+5	5.8	ar:change	lemma	Ledger.Tight.drop	ClosedBounds	lean/ClosedBounds.lean
+5	5.8	ar:change	lemma	Ledger.Lift.target	LedgerComparison	lean/LedgerComparison.lean
+5	5.9	ar:balance	lemma	Ledger.Incidence.relation	SignedSubset	lean/SignedSubset.lean
+5	5.9	ar:balance	lemma	Ledger.Incidence.adjacent	AdjacentLevels	lean/AdjacentLevels.lean
+5	5.9	ar:balance	lemma	Ledger.adjacent_sizes	FreeLevels	lean/FreeLevels.lean
+5	5.9	ar:balance	lemma	Ledger.level_logits	FreeLevels	lean/FreeLevels.lean
+5	5.9	ar:balance	lemma	Ledger.balance_exists	BalancedMatrices	lean/BalancedMatrices.lean
+5	5.10	ar:convex	theorem	Ledger.Tight.send	ThroughEndpoint	lean/ThroughEndpoint.lean
+5	5.10	ar:convex	theorem	Ledger.Balance.recover	RestoreWire	lean/RestoreWire.lean
+5	5.10	ar:convex	theorem	Ledger.middle_loss	MiddleLoss	lean/MiddleLoss.lean
+5	5.10	ar:convex	theorem	Ledger.first_middle	OneMovement	lean/OneMovement.lean
+5	5.10	ar:convex	theorem	Ledger.Balance.up_bounds	EndpointBounds	lean/EndpointBounds.lean
+5	5.10	ar:convex	theorem	Ledger.Balance.down_bounds	EndpointBounds	lean/EndpointBounds.lean
+5	5.10	ar:convex	theorem	Ledger.mix_up	MixWeights	lean/MixWeights.lean
+5	5.10	ar:convex	theorem	Ledger.mix_down	MixWeights	lean/MixWeights.lean
+5	5.10	ar:convex	theorem	Ledger.FourBound.improve	ImproveMotion	lean/ImproveMotion.lean
+5	5.10	ar:convex	theorem	Ledger.Geometric.midway	ManyMovements	lean/ManyMovements.lean
+5	5.10	ar:convex	theorem	Ledger.Tested.qmid	RationalMovement	lean/RationalMovement.lean
+5	5.10	ar:convex	theorem	Ledger.Lift.midpoint	LedgerComparison	lean/LedgerComparison.lean
+5	5.11	ar:bend	lemma	Ledger.Bend.finite_total	DifferenceMass	lean/DifferenceMass.lean
+5	5.11	ar:bend	lemma	Ledger.Bend.dyadic	DyadicBend	lean/DyadicBend.lean
+5	5.11	ar:bend	lemma	Ledger.Bend.suitable	DyadicBend	lean/DyadicBend.lean
+5	5.11	ar:bend	lemma	Ledger.Bend.sample	LineSample	lean/LineSample.lean
+5	5.11	ar:bend	lemma	Ledger.Bend.reflected	TwoOrientations	lean/TwoOrientations.lean
+5	5.11	ar:bend	lemma	Ledger.Bend.orient	SelectTilt	lean/SelectTilt.lean
+5	5.11	ar:bend	lemma	Ledger.Placement.choose	FindDrawing	lean/FindDrawing.lean
+5	5.11	ar:bend	lemma	Ledger.Placement.upper	StandingWidth	lean/StandingWidth.lean
+5	5.11	ar:bend	lemma	Ledger.Placement.cheap	StandingWidth	lean/StandingWidth.lean
+5	5.12	ar:baseline	proposition	StackUpper.supply	BoardStackUpper	lean/BoardStackUpper.lean
+5	5.12	ar:baseline	proposition	ReadLists.recover	BoardReadLists	lean/BoardReadLists.lean
+5	5.12	ar:baseline	proposition	ReadLists.flat	BoardReadLists	lean/BoardReadLists.lean
+5	5.12	ar:baseline	proposition	StackLower.reflection	BoardStackLower	lean/BoardStackLower.lean
+5	5.12	ar:baseline	proposition	StackLower.bound	BoardStackLower	lean/BoardStackLower.lean
+5	5.12	ar:baseline	proposition	PacketLeft.independent	PacketLeft	lean/PacketLeft.lean
+5	5.12	ar:baseline	proposition	StockBounds.low_old	BoardStockBounds	lean/BoardStockBounds.lean
+5	5.12	ar:baseline	proposition	StockBounds.top	BoardStockBounds	lean/BoardStockBounds.lean
+5	5.12	ar:baseline	proposition	StockBounds.low_identity	BoardStockBounds	lean/BoardStockBounds.lean
+5	5.12	ar:baseline	proposition	StationaryStack.at_step	BoardStationaryStack	lean/BoardStationaryStack.lean
+5	5.13	ar:letter	lemma	IntegralCombination.exists_coeff	IntegralCombination	lean/IntegralCombination.lean
+5	5.13	ar:letter	lemma	IntegralCombination.Coeff.project	IntegralCombination	lean/IntegralCombination.lean
+5	5.13	ar:letter	lemma	ProbeLift.integral	BoardProbeLift	lean/BoardProbeLift.lean
+5	5.13	ar:letter	lemma	MarkedWords.select	BoardMarkedWords	lean/BoardMarkedWords.lean
+5	5.13	ar:letter	lemma	AdjustedProbe.rescale	BoardAdjustedProbe	lean/BoardAdjustedProbe.lean
+5	5.13	ar:letter	lemma	AdjustedProbe.coarse	BoardAdjustedProbe	lean/BoardAdjustedProbe.lean
+5	5.13	ar:letter	lemma	WordSizes.high	BoardWordSizes	lean/BoardWordSizes.lean
+5	5.13	ar:letter	lemma	MarkedLift.bound	BoardMarkedLift	lean/BoardMarkedLift.lean
+5	5.13	ar:letter	lemma	BoundedLetter.bound	BoardBoundedLetter	lean/BoardBoundedLetter.lean
+5	5.14	ar:positions	lemma	DenseOffsets.exists_code	DenseOffsets	lean/DenseOffsets.lean
+5	5.14	ar:positions	lemma	DenseOffsets.Code.read	DenseOffsets	lean/DenseOffsets.lean
+5	5.14	ar:positions	lemma	RevealPosition.positions	BoardRevealPosition	lean/BoardRevealPosition.lean
+5	5.14	ar:positions	lemma	PositionBonus.compute	BoardPositionBonus	lean/BoardPositionBonus.lean
+5	5.14	ar:positions	lemma	PositionBonus.bonus	BoardPositionBonus	lean/BoardPositionBonus.lean
+5	5.14	ar:positions	lemma	IdealPrice.lower	BoardIdealPrice	lean/BoardIdealPrice.lean
+5	5.14	ar:positions	lemma	LocalStack.obtain_data	BoardLocalStack	lean/BoardLocalStack.lean
+5	5.15	ar:exact	lemma	GoodTerms.raw_sum	GoodTerms	lean/GoodTerms.lean
+5	5.15	ar:exact	lemma	GoodTerms.remainder_sum	GoodTerms	lean/GoodTerms.lean
+5	5.15	ar:exact	lemma	GoodTerms.kept	GoodTerms	lean/GoodTerms.lean
+5	5.15	ar:exact	lemma	RestoreIdentity.projected	RestoreIdentity	lean/RestoreIdentity.lean
+5	5.15	ar:exact	lemma	RestoreIdentity.restore	RestoreIdentity	lean/RestoreIdentity.lean
+5	5.15	ar:exact	lemma	DecodedAction.decoded	BoardDecodedAction	lean/BoardDecodedAction.lean
+5	5.16	ar:two	lemma	HybridWords.first	HybridWords	lean/HybridWords.lean
+5	5.16	ar:two	lemma	HybridWords.second	HybridWords	lean/HybridWords.lean
+5	5.16	ar:two	lemma	HybridWords.horizontal	HybridWords	lean/HybridWords.lean
+5	5.16	ar:two	lemma	SymbolCost.symbols	SymbolCost	lean/SymbolCost.lean
+5	5.16	ar:two	lemma	SymbolCost.vertical	SymbolCost	lean/SymbolCost.lean
+5	5.16	ar:two	lemma	PacketCosts.across	PacketCosts	lean/PacketCosts.lean
+5	5.16	ar:two	lemma	PacketCosts.up	PacketCosts	lean/PacketCosts.lean
+5	5.16	ar:two	lemma	SymbolVolume.column	BoardSymbolVolume	lean/BoardSymbolVolume.lean
+5	5.17	ar:one	proposition	PacketVolume.polynomial	BoardPacketVolume	lean/BoardPacketVolume.lean
+5	5.17	ar:one	proposition	CornerBound.walk	BoardCornerBound	lean/BoardCornerBound.lean
+5	5.17	ar:one	proposition	CornerBound.on_row	BoardCornerBound	lean/BoardCornerBound.lean
+5	5.17	ar:one	proposition	CornerBound.on_col	BoardCornerBound	lean/BoardCornerBound.lean
+5	5.17	ar:one	proposition	CornerBound.both	BoardCornerBound	lean/BoardCornerBound.lean
+5	5.17	ar:one	proposition	ResidualTransfer.bound	BoardResidualTransfer	lean/BoardResidualTransfer.lean
+5	5.17	ar:one	proposition	ErrorCost.bound	BoardErrorCost	lean/BoardErrorCost.lean
+5	5.17	ar:one	proposition	DiscrepancyBound.one	BoardDiscrepancyBound	lean/BoardDiscrepancyBound.lean
+5	5.18	ar:word	proposition	WordAction.apply_test	BoardWordAction	lean/BoardWordAction.lean
+5	5.18	ar:word	proposition	WordAction.bound	BoardWordAction	lean/BoardWordAction.lean
+5	5.18	ar:word	proposition	ErrorSelection.decomp	BoardErrorSelection	lean/BoardErrorSelection.lean
+5	5.18	ar:word	proposition	ErrorSelection.bound	BoardErrorSelection	lean/BoardErrorSelection.lean
+5	5.18	ar:word	proposition	WordComparison.bound	BoardWordComparison	lean/BoardWordComparison.lean
+5	5.18	ar:word	proposition	WordComparison.compare	BoardWordComparison	lean/BoardWordComparison.lean
+5	5.18	ar:word	proposition	TestBalance.covers	BoardTestBalance	lean/BoardTestBalance.lean
+5	5.18	ar:word	proposition	TestBalance.exceeds	BoardTestBalance	lean/BoardTestBalance.lean
+5	5.18	ar:word	proposition	SinglePacket.collision	BoardSinglePacket	lean/BoardSinglePacket.lean
+5	5.18	ar:word	proposition	RationalClash.conflict	BoardRationalClash	lean/BoardRationalClash.lean
+5	5.19	ar:main	theorem	BaseScale.choose	BoardBaseScale	lean/BoardBaseScale.lean
+5	5.19	ar:main	theorem	WordLength.choose	WordLength	lean/WordLength.lean
+5	5.19	ar:main	theorem	ScaleBounds.room	BoardScaleBounds	lean/BoardScaleBounds.lean
+5	5.19	ar:main	theorem	ScaleBounds.slots	BoardScaleBounds	lean/BoardScaleBounds.lean
+5	5.19	ar:main	theorem	ScalePressure.cancel	BoardScalePressure	lean/BoardScalePressure.lean
+5	5.19	ar:main	theorem	ScalePressure.win	BoardScalePressure	lean/BoardScalePressure.lean
+5	5.19	ar:main	theorem	ScalePressure.valid	BoardScalePressure	lean/BoardScalePressure.lean
+5	5.19	ar:main	theorem	DirectRows.compare	BoardDirectRows	lean/BoardDirectRows.lean
+5	5.19	ar:main	theorem	DirectResults.sparse	BoardDirectResults	lean/BoardDirectResults.lean
+5	5.19	ar:main	theorem	DirectResults.short_lists	BoardDirectResults	lean/BoardDirectResults.lean
+5		ch:ar	text	Ledger.Source	PlaneSource	lean/PlaneSource.lean
+5		ch:ar	text	Ledger.Book	IntegerBook	lean/IntegerBook.lean
+5		ch:ar	text	Ledger.Tested	OneDenominator	lean/OneDenominator.lean
+5		ch:ar	text	Ledger.Calibrated	PlaneSource	lean/PlaneSource.lean
+5		ch:ar	text	Ledger.Ride	WireAllowance	lean/WireAllowance.lean
+5		ch:ar	text	Ledger.Tight	ClosedBounds	lean/ClosedBounds.lean
+5		ch:ar	text	Ledger.Lift	ResidueBounds	lean/ResidueBounds.lean
+5		ch:ar	text	Ledger.Walk	MovingBoards	lean/MovingBoards.lean
+5		ch:ar	text	DenseOffsets.exists_code	DenseOffsets	lean/DenseOffsets.lean
+6	6.1	nb:orders	lemma	Ledger.Sim.trans	UniformSimulation	lean/UniformSimulation.lean
+6	6.1	nb:orders	lemma	Ledger.Menu.Refines.compare	ContextRules	lean/ContextRules.lean
+6	6.1	nb:orders	lemma	Ledger.Menu.Compare.send	ContextRules	lean/ContextRules.lean
+6	6.1	nb:orders	lemma	Ledger.Menu.Compare.sim	ContextRules	lean/ContextRules.lean
+6	6.1	nb:orders	lemma	Ledger.Menu.rules	ContextRules	lean/ContextRules.lean
+6	6.1	nb:orders	lemma	Ledger.Menu.compare_one	ContextRules	lean/ContextRules.lean
+6	6.1	nb:orders	lemma	Ledger.Menu.compare_cap	BinaryResources	lean/BinaryResources.lean
+6	6.2	nb:batches	lemma	Ledger.Word.chunks	EqualBatches	lean/EqualBatches.lean
+6	6.2	nb:batches	lemma	Ledger.Valid.raised	UniformPowerLetters	lean/UniformPowerLetters.lean
+6	6.2	nb:batches	lemma	Ledger.Combo.given	ExpansionWords	lean/ExpansionWords.lean
+6	6.2	nb:batches	lemma	Ledger.Batches.of_pieces	ExpansionBatching	lean/ExpansionBatching.lean
+6	6.2	nb:batches	lemma	Ledger.Sim.of_batches	RestoringShortWords	lean/RestoringShortWords.lean
+6	6.2	nb:batches	lemma	Ledger.Menu.compare_blocks	ComparisonFromPrices	lean/ComparisonFromPrices.lean
+6	6.2	nb:batches	lemma	Ledger.Menu.compare_expansions	ComparisonFromPrices	lean/ComparisonFromPrices.lean
+6	6.3	nb:sep	theorem	Arbiter.Rules.closed	OrderedAlternatives	lean/OrderedAlternatives.lean
+6	6.3	nb:sep	theorem	Arbiter.Rules.sign	TwoSigns	lean/TwoSigns.lean
+6	6.3	nb:sep	theorem	Arbiter.Rules.absorb	TwoSigns	lean/TwoSigns.lean
+6	6.3	nb:sep	theorem	Arbiter.linearly_extend	CompleteAlternative	lean/CompleteAlternative.lean
+6	6.3	nb:sep	theorem	Arbiter.Ordered.price	PriceCalibration	lean/PriceCalibration.lean
+6	6.3	nb:sep	theorem	Arbiter.separate	OneUnitLoss	lean/OneUnitLoss.lean
+6	6.3	nb:sep	theorem	Arbiter.release	OneUnitLoss	lean/OneUnitLoss.lean
+6	6.3	nb:sep	theorem	Ledger.Menu.compare_of_prices	ComparisonFromPrices	lean/ComparisonFromPrices.lean
+6	6.3	nb:sep	theorem	Arbiter.compact_spectrum	PriceSpace	lean/PriceSpace.lean
+6	6.4	nb:sum	proposition	Ledger.Tariff.diag_width	SharedPrice	lean/SharedPrice.lean
+6	6.4	nb:sum	proposition	Ledger.Tariff.width_mono	SharedPrice	lean/SharedPrice.lean
+6	6.4	nb:sum	proposition	Ledger.Tariff.attach	AdditionalEndpoint	lean/AdditionalEndpoint.lean
+6	6.4	nb:sum	proposition	Ledger.Tariff.gap_triangle	WireGeometry	lean/WireGeometry.lean
+6	6.4	nb:sum	proposition	Ledger.Tariff.scalar	IntegralTariff	lean/IntegralTariff.lean
+6	6.4	nb:sum	proposition	Ledger.Tariff.contract	IntegralTariff	lean/IntegralTariff.lean
+6	6.4	nb:sum	proposition	Ledger.Tariff.product	IntegralTariff	lean/IntegralTariff.lean
+6	6.4	nb:sum	proposition	Ledger.sliceBuilt	SharedClassSum	lean/SharedClassSum.lean
+6	6.4	nb:sum	proposition	Ledger.sum_expansion	SumComparison	lean/SumComparison.lean
+6	6.4	nb:sum	proposition	Ledger.sum_compare	SumComparison	lean/SumComparison.lean
+6	6.4	nb:sum	proposition	Ledger.Tariff.total	PriceOfSum	lean/PriceOfSum.lean
+6	6.4	nb:sum	proposition	Ledger.Tariff.book_equal	BookFromTariff	lean/BookFromTariff.lean
+6	6.5	nb:limit	lemma	Ledger.Tariff.star	WireGeometry	lean/WireGeometry.lean
+6	6.5	nb:limit	lemma	Ledger.Limited.menu	LimitedPrices	lean/LimitedPrices.lean
+6	6.5	nb:limit	lemma	Ledger.limit_tariff	LimitedPrices	lean/LimitedPrices.lean
+6	6.5	nb:limit	lemma	Ledger.Limited.select	SelectPriceLimit	lean/SelectPriceLimit.lean
+6	6.5	nb:limit	lemma	Ledger.Approaches.preserves	SelectPriceLimit	lean/SelectPriceLimit.lean
+6	6.6	nb:net	lemma	Ledger.Square.built	SquareOffers	lean/SquareOffers.lean
+6	6.6	nb:net	lemma	Ledger.Square.sources	SquareOffers	lean/SquareOffers.lean
+6	6.6	nb:net	lemma	Ledger.Square.factors	SquareFactors	lean/SquareFactors.lean
+6	6.6	nb:net	lemma	Ledger.Square.rational	RationalNetworks	lean/RationalNetworks.lean
+6	6.6	nb:net	lemma	Ledger.Square.from_supply	SquareRestrictions	lean/SquareRestrictions.lean
+6	6.6	nb:net	lemma	Ledger.Square.certificate	DictionaryNetworks	lean/DictionaryNetworks.lean
+6	6.6	nb:net	lemma	Ledger.Square.Has.prod	SquareProducts	lean/SquareProducts.lean
+6	6.6	nb:net	lemma	Ledger.Square.outputs	WordNetworks	lean/WordNetworks.lean
+6	6.6	nb:net	lemma	Ledger.Square.network	DictionaryNetworks	lean/DictionaryNetworks.lean
+6	6.7	nb:strict	theorem	Ledger.Menu.Compare.sim	ContextRules	lean/ContextRules.lean
+6	6.7	nb:strict	theorem	Ledger.Square.simulated	SquareSimulation	lean/SquareSimulation.lean
+6	6.7	nb:strict	theorem	Ledger.Square.offered	SquareSimulation	lean/SquareSimulation.lean
+6	6.7	nb:strict	theorem	Ledger.Square.rate	NetworkReading	lean/NetworkReading.lean
+6	6.7	nb:strict	theorem	Dyad.cleared_coefficient	CoefficientRounding	lean/CoefficientRounding.lean
+6	6.7	nb:strict	theorem	Ledger.Square.reading	NetworkReading	lean/NetworkReading.lean
+6	6.7	nb:strict	theorem	Ledger.Square.crossing	CrossingReduction	lean/CrossingReduction.lean
+6	6.7	nb:strict	theorem	Ledger.Square.Bridge.rule	NoCrossingBridge	lean/NoCrossingBridge.lean
+6	6.7	nb:strict	theorem	Ledger.noCrossing_implies_nonTree	NoCrossingBridge	lean/NoCrossingBridge.lean
+6	6.7	nb:strict	theorem	Ledger.nonTree_independent	NoCrossingBridge	lean/NoCrossingBridge.lean
+6	6.8	nb:descend	lemma	Ledger.small_side	ShorterBundle	lean/ShorterBundle.lean
+6	6.8	nb:descend	lemma	Ledger.Covers.mul	CoveredAlternatives	lean/CoveredAlternatives.lean
+6	6.8	nb:descend	lemma	Ledger.Covers.alt	CoveredAlternatives	lean/CoveredAlternatives.lean
+6	6.8	nb:descend	lemma	Ledger.Covers.get	CoveredAlternatives	lean/CoveredAlternatives.lean
+6	6.8	nb:descend	lemma	Ledger.Word.filter_supported	DescentOfSimulation	lean/DescentOfSimulation.lean
+6	6.8	nb:descend	lemma	Ledger.Sim.descend	DescentOfSimulation	lean/DescentOfSimulation.lean
+6	6.8	nb:descend	lemma	Ledger.Covers.forward	CutAtMidpoint	lean/CutAtMidpoint.lean
+6	6.8	nb:descend	lemma	Ledger.Covers.descend	CutAtMidpoint	lean/CutAtMidpoint.lean
+6	6.9	nb:mids	theorem	Ledger.Request.collect	StrictRequests	lean/StrictRequests.lean
+6	6.9	nb:mids	theorem	Ledger.Request.obtain_price	MidpointConstraints	lean/MidpointConstraints.lean
+6	6.9	nb:mids	theorem	Ledger.Observes.bound	MidpointConstraints	lean/MidpointConstraints.lean
+6	6.9	nb:mids	theorem	Ledger.Observes.exact_cost	MidpointConstraints	lean/MidpointConstraints.lean
+6	6.9	nb:mids	theorem	Ledger.Observes.positive	MidpointRescaling	lean/MidpointRescaling.lean
+6	6.9	nb:mids	theorem	Ledger.Observes.normalize	MidpointRescaling	lean/MidpointRescaling.lean
+6	6.9	nb:mids	theorem	Ledger.Tariff.midpoint	PreservedMidpoint	lean/PreservedMidpoint.lean
+6	6.9	nb:mids	theorem	Ledger.Tariff.extend_mid	OneMoreSite	lean/OneMoreSite.lean
+6	6.9	nb:mids	theorem	Ledger.Tariff.many_mids	AdjoinFamily	lean/AdjoinFamily.lean
+6	6.10	nb:joint	lemma	Ledger.Tariff.move	TariffMovement	lean/TariffMovement.lean
+6	6.10	nb:joint	lemma	Ledger.Tariff.zero_moves	TariffMovement	lean/TariffMovement.lean
+6	6.10	nb:joint	lemma	Ledger.single_mid	OneMidpointMove	lean/OneMidpointMove.lean
+6	6.10	nb:joint	lemma	Ledger.FourMetric.improve	PseudometricImprovement	lean/PseudometricImprovement.lean
+6	6.10	nb:joint	lemma	Ledger.Tariff.midway	JointInterpolation	lean/JointInterpolation.lean
+6	6.10	nb:joint	lemma	Ledger.Tight.no_rate	ZeroPenalty	lean/ZeroPenalty.lean
+6	6.10	nb:joint	lemma	Ledger.Tariff.express	BoardCoordinates	lean/BoardCoordinates.lean
+6	6.10	nb:joint	lemma	Ledger.Tariff.cost_mid	SimultaneousDisplacement	lean/SimultaneousDisplacement.lean
+6	6.10	nb:joint	lemma	Ledger.Tariff.menu_mid	JointGap	lean/JointGap.lean
+6	6.10	nb:joint	lemma	Ledger.Tariff.Mid.joint	JointGap	lean/JointGap.lean
+6	6.11	nb:segments	proposition	Ledger.Track.halve	SegmentHalving	lean/SegmentHalving.lean
+6	6.11	nb:segments	proposition	Ledger.Tariff.grids	DyadicSegments	lean/DyadicSegments.lean
+6	6.11	nb:segments	proposition	Ledger.Approaches.arc	FullSegments	lean/FullSegments.lean
+6	6.11	nb:segments	proposition	Ledger.Tariff.segments	FullSegments	lean/FullSegments.lean
+6	6.11	nb:segments	proposition	Ledger.Track.distance	LengthsOnSegments	lean/LengthsOnSegments.lean
+6	6.11	nb:segments	proposition	Ledger.Track.middle	LengthsOnSegments	lean/LengthsOnSegments.lean
+6	6.11	nb:segments	proposition	Ledger.Track.joint	ConvexDistance	lean/ConvexDistance.lean
+6	6.11	nb:segments	proposition	Ledger.Track.chord	ConvexDistance	lean/ConvexDistance.lean
+6	6.12	nb:slope	lemma	Ledger.BadFour.positive	FourPointSlack	lean/FourPointSlack.lean
+6	6.12	nb:slope	lemma	Ledger.Track.arm	FourPointSlack	lean/FourPointSlack.lean
+6	6.12	nb:slope	lemma	Ledger.BadFour.bent	ThirdVertex	lean/ThirdVertex.lean
+6	6.12	nb:slope	lemma	Ledger.NonTree.bend	ThirdVertex	lean/ThirdVertex.lean
+6	6.12	nb:slope	lemma	Ledger.Interior.height	ThirdVertex	lean/ThirdVertex.lean
+6	6.12	nb:slope	lemma	Ledger.Interior.slope	StrictSecants	lean/StrictSecants.lean
+6	6.12	nb:slope	lemma	Ledger.GoodSlope.persist	SegmentFan	lean/SegmentFan.lean
+6	6.12	nb:slope	lemma	Ledger.GoodSlope.diff	StrictSecants	lean/StrictSecants.lean
+6	6.13	nb:flat	proposition	Ledger.Bend.fill	SegmentFan	lean/SegmentFan.lean
+6	6.13	nb:flat	proposition	Ledger.Fan.speed_limit	RescaledFan	lean/RescaledFan.lean
+6	6.13	nb:flat	proposition	Ledger.Fan.rise	ZoomLengths	lean/ZoomLengths.lean
+6	6.13	nb:flat	proposition	Ledger.Fan.ground	ZoomLengths	lean/ZoomLengths.lean
+6	6.13	nb:flat	proposition	Ledger.Fan.across	ZoomLengths	lean/ZoomLengths.lean
+6	6.13	nb:flat	proposition	Ledger.Fan.transverse	ZoomSeparation	lean/ZoomSeparation.lean
+6	6.13	nb:flat	proposition	Ledger.Fan.limit	HalfPlaneLimit	lean/HalfPlaneLimit.lean
+6	6.13	nb:flat	proposition	Ledger.HalfPlane.increasing	RayDeficit	lean/RayDeficit.lean
+6	6.13	nb:flat	proposition	Ledger.HalfPlane.bounded	RayDeficit	lean/RayDeficit.lean
+6	6.13	nb:flat	proposition	Ledger.HalfPlane.closes	HorizontalShifts	lean/HorizontalShifts.lean
+6	6.13	nb:flat	proposition	Ledger.HalfPlane.flatten	StraightRows	lean/StraightRows.lean
+6	6.13	nb:flat	proposition	Ledger.HalfPlane.extend	FullPlane	lean/FullPlane.lean
+6	6.13	nb:flat	proposition	Ledger.Flat.translate	ParallelShifts	lean/ParallelShifts.lean
+6	6.14	nb:min	lemma	Ledger.ClosedFamily.minimize	PointwiseMinimum	lean/PointwiseMinimum.lean
+6	6.15	nb:norm	theorem	Ledger.Flat.family	DoubleDistances	lean/DoubleDistances.lean
+6	6.15	nb:norm	theorem	Ledger.Flat.doubled	DoubleDistances	lean/DoubleDistances.lean
+6	6.15	nb:norm	theorem	Ledger.Flat.shorter	DoubleDistances	lean/DoubleDistances.lean
+6	6.15	nb:norm	theorem	Ledger.Flat.balance	BalancedDistances	lean/BalancedDistances.lean
+6	6.15	nb:norm	theorem	Ledger.Balanced.middle	BalancedDistances	lean/BalancedDistances.lean
+6	6.15	nb:norm	theorem	Ledger.Balanced.segment	GapHomogeneity	lean/GapHomogeneity.lean
+6	6.15	nb:norm	theorem	Ledger.Balanced.piece	GapHomogeneity	lean/GapHomogeneity.lean
+6	6.15	nb:norm	theorem	Ledger.Balanced.rescale	PlaneNorm	lean/PlaneNorm.lean
+6	6.15	nb:norm	theorem	Ledger.Flat.separation	SeparatedAxes	lean/SeparatedAxes.lean
+6	6.15	nb:norm	theorem	Ledger.Flat.definite	SeparatedAxes	lean/SeparatedAxes.lean
+6	6.15	nb:norm	theorem	Ledger.Flat.offset	SeparatedAxes	lean/SeparatedAxes.lean
+6	6.15	nb:norm	theorem	Ledger.NonTree.balanced	PlaneNorm	lean/PlaneNorm.lean
+6	6.15	nb:norm	theorem	Ledger.NonTree.plane	InducedPlane	lean/InducedPlane.lean
+6	6.16	nb:subadd	proposition	Ledger.FullFamily.minimize	FullFamilyMinimum	lean/FullFamilyMinimum.lean
+6	6.16	nb:subadd	proposition	Ledger.Isometric.minimize	LeastPrices	lean/LeastPrices.lean
+6	6.16	nb:subadd	proposition	Ledger.Isometric.translate	MovingPlacements	lean/MovingPlacements.lean
+6	6.16	nb:subadd	proposition	Ledger.Isometric.geometric	BoardIsometry	lean/BoardIsometry.lean
+6	6.16	nb:subadd	proposition	Ledger.Isometric.interpolate	PriceInterpolation	lean/PriceInterpolation.lean
+6	6.16	nb:subadd	proposition	Ledger.Least.down	PriceInterpolation	lean/PriceInterpolation.lean
+6	6.16	nb:subadd	proposition	Ledger.Least.scale	PriceHomogeneity	lean/PriceHomogeneity.lean
+6	6.16	nb:subadd	proposition	Ledger.Least.subadd	PriceHomogeneity	lean/PriceHomogeneity.lean
+6	6.16	nb:subadd	proposition	Ledger.Least.sum_width	SumOfPositions	lean/SumOfPositions.lean
+6	6.17	nb:initial	lemma	Ledger.extract	RationalNodes	lean/RationalNodes.lean
+6	6.17	nb:initial	lemma	Ledger.extract_int	RationalNodes	lean/RationalNodes.lean
+6	6.17	nb:initial	lemma	Ledger.Degenerates.pieces	DegenerationBound	lean/DegenerationBound.lean
+6	6.17	nb:initial	lemma	Ledger.Degenerates.le	DegenerationBound	lean/DegenerationBound.lean
+6	6.17	nb:initial	lemma	Ledger.Board.LocalWeight.filter	EqualityFilter	lean/EqualityFilter.lean
+6	6.17	nb:initial	lemma	Ledger.Board.Res.weight	EqualityFilter	lean/EqualityFilter.lean
+6	6.18	nb:inc	lemma	Ledger.Copy.local_rule	OverlapRule	lean/OverlapRule.lean
+6	6.18	nb:inc	lemma	Ledger.Copy.score	CopyingPenalty	lean/CopyingPenalty.lean
+6	6.18	nb:inc	lemma	Ledger.Copy.variance_eq	CopyingPenalty	lean/CopyingPenalty.lean
+6	6.18	nb:inc	lemma	Ledger.Copy.exact_face	CopyingFace	lean/CopyingFace.lean
+6	6.18	nb:inc	lemma	Ledger.Copy.filter	CopyingFilter	lean/CopyingFilter.lean
+6	6.18	nb:inc	lemma	Ledger.Copy.first	CopiedCoefficient	lean/CopiedCoefficient.lean
+6	6.18	nb:inc	lemma	Ledger.Copy.evaluate	CommonCopy	lean/CommonCopy.lean
+6	6.18	nb:inc	lemma	Ledger.Copy.remove_overhead	AlphabetOverhead	lean/AlphabetOverhead.lean
+6	6.18	nb:inc	lemma	Ledger.Tariff.increment	SubmodularWidth	lean/SubmodularWidth.lean
+6	6.18	nb:inc	lemma	Ledger.Increment.union	WidthIncrements	lean/WidthIncrements.lean
+6	6.19	nb:opp	proposition	Ledger.Isometric.slide_width	WidthAlongSegment	lean/WidthAlongSegment.lean
+6	6.19	nb:opp	proposition	Ledger.Isometric.chain	WidthAlongSegment	lean/WidthAlongSegment.lean
+6	6.19	nb:opp	proposition	Ledger.Isometric.add_segment	WidthAlongSegment	lean/WidthAlongSegment.lean
+6	6.19	nb:opp	proposition	Ledger.corners.sums	OppositeTriangles	lean/OppositeTriangles.lean
+6	6.19	nb:opp	proposition	Ledger.Least.opposite	OppositeTriangles	lean/OppositeTriangles.lean
+6	6.20	nb:source	theorem	Ledger.nonTree_independent	NoCrossingBridge	lean/NoCrossingBridge.lean
+6	6.20	nb:source	theorem	Ledger.NonTree.plane	InducedPlane	lean/InducedPlane.lean
+6	6.20	nb:source	theorem	Ledger.Isometric.minimize	LeastPrices	lean/LeastPrices.lean
+6	6.20	nb:source	theorem	Ledger.real_test_independent	RealTestProof	lean/RealTestProof.lean
+6	6.20	nb:source	theorem	Ledger.Least.calibrated	GeometricReduction	lean/GeometricReduction.lean
+6	6.20	nb:source	theorem	Ledger.NonTree.source	GeometricReduction	lean/GeometricReduction.lean
+6	6.20	nb:source	theorem	source_independent	IndependentSource	lean/IndependentSource.lean
+6		ch:nb	text	Ledger.Valid	BlockWords	lean/BlockWords.lean
+6		ch:nb	text	Ledger.Word	BlockWords	lean/BlockWords.lean
+6		ch:nb	text	Ledger.Outputs	BlockOutput	lean/BlockOutput.lean
+6		ch:nb	text	Ledger.Sim	UniformSimulation	lean/UniformSimulation.lean
+6		ch:nb	text	Ledger.Menu.Compare	ContextRules	lean/ContextRules.lean
+6		ch:nb	text	Ledger.Tariff	HomogeneousPrices	lean/HomogeneousPrices.lean
+6		ch:nb	text	Ledger.Menu.Pieces	ExpansionCost	lean/ExpansionCost.lean
+6		ch:nb	text	Ledger.Least	LeastPrices	lean/LeastPrices.lean
+6		ch:nb	text	Ledger.Degenerates	DegenerationBound	lean/DegenerationBound.lean
+6		ch:nb	text	Ledger.Copy.copy	CommonCopy	lean/CommonCopy.lean
+7	7.1	hg:main	theorem	Ledger.TraceTransfer.test	RealReduction	lean/RealReduction.lean
+7	7.1	hg:main	theorem	Ledger.real_test_independent	RealTestProof	lean/RealTestProof.lean
+7	7.2	hg:fork	lemma	Ledger.create_split	KeyDecomposition	lean/KeyDecomposition.lean
+7	7.2	hg:fork	lemma	Ledger.many_splits	ManyDecompositions	lean/ManyDecompositions.lean
+7	7.2	hg:fork	lemma	Ledger.Split.fork	EvenFork	lean/EvenFork.lean
+7	7.2	hg:fork	lemma	Ledger.failed_test	PriceSplit	lean/PriceSplit.lean
+7	7.3	hg:layers	lemma	Ledger.Fork.assemble	GradeByCount	lean/GradeByCount.lean
+7	7.3	hg:layers	lemma	Ledger.Fork.part_cost	GradeByCount	lean/GradeByCount.lean
+7	7.3	hg:layers	lemma	Ledger.Fork.part_size	GradeByCount	lean/GradeByCount.lean
+7	7.3	hg:layers	lemma	Ledger.Fork.read_of_probes	LayerProbes	lean/LayerProbes.lean
+7	7.3	hg:layers	lemma	Ledger.Fork.free	LayerProbes	lean/LayerProbes.lean
+7	7.3	hg:layers	lemma	Ledger.Fork.shred	LayerProbes	lean/LayerProbes.lean
+7	7.3	hg:layers	lemma	Ledger.Shred.send	LayerTransfers	lean/LayerTransfers.lean
+7	7.3	hg:layers	lemma	Ledger.Shred.mul	LayerPowers	lean/LayerPowers.lean
+7	7.3	hg:layers	lemma	Ledger.Shred.power	LayerPowers	lean/LayerPowers.lean
+7	7.3	hg:layers	lemma	Ledger.Shred.prod	LayerPowers	lean/LayerPowers.lean
+7	7.3	hg:layers	lemma	Ledger.Shred.flagged	LayerSize	lean/LayerSize.lean
+7	7.3	hg:layers	lemma	Ledger.Shred.of_power	MenuLayers	lean/MenuLayers.lean
+7	7.4	hg:deficits	lemma	Ledger.Least.finite_tests	MinimalityTests	lean/MinimalityTests.lean
+7	7.4	hg:deficits	lemma	Ledger.Least.deficits	LinearDeficits	lean/LinearDeficits.lean
+7	7.5	hg:lattice	proposition	Ledger.Tariff.motion	PriceContinuity	lean/PriceContinuity.lean
+7	7.5	hg:lattice	proposition	Ledger.Smooth.fine	LatticeModels	lean/LatticeModels.lean
+7	7.5	hg:lattice	proposition	Ledger.Smooth.rounded_tests	RoundedTests	lean/RoundedTests.lean
+7	7.5	hg:lattice	proposition	Ledger.Smooth.first	LatticeSweeps	lean/LatticeSweeps.lean
+7	7.5	hg:lattice	proposition	Ledger.Smooth.potential	BoundedPotential	lean/BoundedPotential.lean
+7	7.5	hg:lattice	proposition	Ledger.Smooth.drift	BoundaryDrift	lean/BoundaryDrift.lean
+7	7.5	hg:lattice	proposition	Ledger.Smooth.accumulation	TotalDeficit	lean/TotalDeficit.lean
+7	7.5	hg:lattice	proposition	Ledger.Smooth.net	FiniteLatticeTests	lean/FiniteLatticeTests.lean
+7	7.6	hg:means	lemma	Ledger.Bary.first	BinaryMeans	lean/BinaryMeans.lean
+7	7.6	hg:means	lemma	Ledger.Bary.second	BinaryMeans	lean/BinaryMeans.lean
+7	7.6	hg:means	lemma	Ledger.Bary.pair	PriceMeans	lean/PriceMeans.lean
+7	7.6	hg:means	lemma	Ledger.Bary.matched	PriceMeans	lean/PriceMeans.lean
+7	7.6	hg:means	lemma	Ledger.Omit.total	OmitSlots	lean/OmitSlots.lean
+7	7.6	hg:means	lemma	Ledger.Average.shrink	ContractingMeans	lean/ContractingMeans.lean
+7	7.6	hg:means	lemma	Ledger.Average.update	MeanFamilies	lean/MeanFamilies.lean
+7	7.6	hg:means	lemma	Ledger.Average.repeated	MeanFamilies	lean/MeanFamilies.lean
+7	7.6	hg:means	lemma	Ledger.Average.advance	SymmetricMeans	lean/SymmetricMeans.lean
+7	7.6	hg:means	lemma	Ledger.Tariff.means	SymmetricMeans	lean/SymmetricMeans.lean
+7	7.7	hg:jump	lemma	Ledger.overlap	EmpiricalCoupling	lean/EmpiricalCoupling.lean
+7	7.7	hg:jump	lemma	Ledger.dual_match	EmpiricalCoupling	lean/EmpiricalCoupling.lean
+7	7.7	hg:jump	lemma	Ledger.Smooth.second	SecondDifferences	lean/SecondDifferences.lean
+7	7.7	hg:jump	lemma	Ledger.Smooth.long_step	DiscreteDifferences	lean/DiscreteDifferences.lean
+7	7.7	hg:jump	lemma	Ledger.Smooth.discrepancy	LongStepCoupling	lean/LongStepCoupling.lean
+7	7.7	hg:jump	lemma	Ledger.Smooth.couple	LongStepCoupling	lean/LongStepCoupling.lean
+7	7.7	hg:jump	lemma	Ledger.Smooth.trial_bound	JumpJensen	lean/JumpJensen.lean
+7	7.7	hg:jump	lemma	Ledger.Smooth.transfer	UniformSmoothing	lean/UniformSmoothing.lean
+7	7.8	hg:amp	proposition	Ledger.Smooth.Net.wide	CoarseChart	lean/CoarseChart.lean
+7	7.8	hg:amp	proposition	Ledger.Smooth.Net.Chart.moves	TestDisplacements	lean/TestDisplacements.lean
+7	7.8	hg:amp	proposition	Ledger.Smooth.Net.Chart.shift	TestDisplacements	lean/TestDisplacements.lean
+7	7.8	hg:amp	proposition	Ledger.Smooth.Net.Chart.fine_cost	GridPlacement	lean/GridPlacement.lean
+7	7.8	hg:amp	proposition	Ledger.Smooth.Net.Chart.tightened	AnchoredCost	lean/AnchoredCost.lean
+7	7.8	hg:amp	proposition	Ledger.Smooth.average	BoxTranslation	lean/BoxTranslation.lean
+7	7.8	hg:amp	proposition	Ledger.Smooth.Net.Chart.lower	AnchoredCost	lean/AnchoredCost.lean
+7	7.8	hg:amp	proposition	Ledger.Smooth.Net.choose_side	AmplificationBox	lean/AmplificationBox.lean
+7	7.9	hg:panels	lemma	Ledger.Least.line_width	PanelWidth	lean/PanelWidth.lean
+7	7.9	hg:panels	lemma	Ledger.Least.rectangle_width	PanelWidth	lean/PanelWidth.lean
+7	7.9	hg:panels	lemma	Ledger.Stage.coordinates	CompactPlane	lean/CompactPlane.lean
+7	7.9	hg:panels	lemma	Ledger.Stage.small_panel	CompactPlane	lean/CompactPlane.lean
+7	7.9	hg:panels	lemma	Ledger.Stage.samples	PlaneSamples	lean/PlaneSamples.lean
+7	7.9	hg:panels	lemma	Ledger.Stage.panels	AnchorPanels	lean/AnchorPanels.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.layout	FixedLayout	lean/FixedLayout.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.Layout.nearby	FixedLayout	lean/FixedLayout.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.Net.Placed.metric	ApproximateLocations	lean/ApproximateLocations.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.Net.Placed.chart	SampledChart	lean/SampledChart.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.Layout.forced	CoarseAnchors	lean/CoarseAnchors.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.Layout.close_hidden	AnchorBudget	lean/AnchorBudget.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.Layout.total	AnchorBudget	lean/AnchorBudget.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.Layout.pick_in	PanelSamples	lean/PanelSamples.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.Layout.sample_chart	CoarseAnchors	lean/CoarseAnchors.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.Layout.upper	FineAnchors	lean/FineAnchors.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.Layout.collapse_tether	TetherExtensions	lean/TetherExtensions.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.Layout.sampled_tether	TetherExtensions	lean/TetherExtensions.lean
+7	7.10	hg:anchor	proposition	Ledger.Smooth.Layout.extend	PlacedExtension	lean/PlacedExtension.lean
+7	7.11	hg:separate	lemma	Ledger.finite_window	PriceWindow	lean/PriceWindow.lean
+7	7.11	hg:separate	lemma	Ledger.penalty_one	PricePenalty	lean/PricePenalty.lean
+7	7.11	hg:separate	lemma	Ledger.penalty	PriceWindowPenalty	lean/PriceWindowPenalty.lean
+7	7.11	hg:separate	lemma	Ledger.choose_rates	PriceWindowPenalty	lean/PriceWindowPenalty.lean
+7	7.11	hg:separate	lemma	Ledger.make_gate	PriceSeparationGate	lean/PriceSeparationGate.lean
+7	7.11	hg:separate	lemma	Ledger.Smooth.Layout.choose_gate	AmplifierChoice	lean/AmplifierChoice.lean
+7	7.12	hg:supply	proposition	Ledger.Menu.all_tariffs	AmplifierComparison	lean/AmplifierComparison.lean
+7	7.12	hg:supply	proposition	Ledger.Smooth.Layout.field_lower	AmplifierComparison	lean/AmplifierComparison.lean
+7	7.12	hg:supply	proposition	Ledger.Smooth.Layout.comparison	AmplifierComparison	lean/AmplifierComparison.lean
+7	7.12	hg:supply	proposition	Ledger.Smooth.Layout.far	FoldedOffer	lean/FoldedOffer.lean
+7	7.12	hg:supply	proposition	Ledger.Smooth.Layout.near	OfferedRates	lean/OfferedRates.lean
+7	7.12	hg:supply	proposition	Ledger.Smooth.Layout.supply_offer	OfferedRates	lean/OfferedRates.lean
+7	7.12	hg:supply	proposition	Ledger.Smooth.Layout.cells_shred	GridLetters	lean/GridLetters.lean
+7	7.12	hg:supply	proposition	Ledger.Smooth.Layout.tether_shred	GridLetters	lean/GridLetters.lean
+7	7.12	hg:supply	proposition	Ledger.Smooth.Layout.supply_backed	GridSupply	lean/GridSupply.lean
+7	7.13	hg:transfer	theorem	Ledger.trace_transfer	TraceComparison	lean/TraceComparison.lean
+7	7.14	hg:force	proposition	Ledger.group_raise	ExtraSupply	lean/ExtraSupply.lean
+7	7.14	hg:force	proposition	Ledger.extra_compare	ExtraSupply	lean/ExtraSupply.lean
+7	7.14	hg:force	proposition	Ledger.Backed.extra_run	ExtraSupply	lean/ExtraSupply.lean
+7	7.14	hg:force	proposition	Ledger.extra_cost	ExtraCost	lean/ExtraCost.lean
+7	7.14	hg:force	proposition	Ledger.Smooth.Layout.room	GridMargins	lean/GridMargins.lean
+7	7.14	hg:force	proposition	Ledger.Menu.Compare.everywhere	GeneralSimulation	lean/GeneralSimulation.lean
+7	7.14	hg:force	proposition	Ledger.Prepared.finish	OnePrecision	lean/OnePrecision.lean
+7	7.14	hg:force	proposition	Ledger.TraceTransfer.batch	TraceTransfer	lean/TraceTransfer.lean
+7	7.14	hg:force	proposition	Ledger.Smooth.Layout.forcing	ForcedGrid	lean/ForcedGrid.lean
+7	7.15	hg:ring	lemma	Ledger.Lift.root_exists	SmallRoot	lean/SmallRoot.lean
+7	7.15	hg:ring	lemma	Ledger.Lift.distinct	RootBounds	lean/RootBounds.lean
+7	7.15	hg:ring	lemma	Ledger.Lift.nonzero	RootBounds	lean/RootBounds.lean
+7	7.15	hg:ring	lemma	Ledger.Lift.tiny	RootBounds	lean/RootBounds.lean
+7	7.15	hg:ring	lemma	Ledger.Lift.size	RootBounds	lean/RootBounds.lean
+7	7.15	hg:ring	lemma	Ledger.Lift.integral	TraceRing	lean/TraceRing.lean
+7	7.15	hg:ring	lemma	Ledger.Lift.highest	RootEquation	lean/RootEquation.lean
+7	7.15	hg:ring	lemma	Ledger.Lift.pt_mem	RootOperator	lean/RootOperator.lean
+7	7.15	hg:ring	lemma	Ledger.Lift.basis_mem	RootOperator	lean/RootOperator.lean
+7	7.15	hg:ring	lemma	Ledger.Lift.directed	DirectedRounding	lean/DirectedRounding.lean
+7	7.15	hg:ring	lemma	Ledger.Lift.rate_points	PowerSeparation	lean/PowerSeparation.lean
+7	7.15	hg:ring	lemma	Ledger.Lift.shifts	ShiftBudget	lean/ShiftBudget.lean
+7	7.16	hg:rows	lemma	Ledger.Lift.Errors.round	RoundedEntry	lean/RoundedEntry.lean
+7	7.16	hg:rows	lemma	Ledger.Lift.Errors.row	RoundedEntry	lean/RoundedEntry.lean
+7	7.16	hg:rows	lemma	Ledger.Lift.Errors.family	RoundedFamily	lean/RoundedFamily.lean
+7	7.16	hg:rows	lemma	Ledger.Lift.Separates.split	RowSplitting	lean/RowSplitting.lean
+7	7.16	hg:rows	lemma	Ledger.Lift.splits_energy	RowSplitting	lean/RowSplitting.lean
+7	7.16	hg:rows	lemma	Ledger.Lift.add_form	RowAssembly	lean/RowAssembly.lean
+7	7.16	hg:rows	lemma	Ledger.Lift.Errors.maps	RoundedMaps	lean/RoundedMaps.lean
+7	7.17	hg:local	corollary	Ledger.Lift.Errors.rows	RowEnergy	lean/RowEnergy.lean
+7	7.17	hg:local	corollary	Ledger.Lift.Errors.localMap	LocalRounding	lean/LocalRounding.lean
+7	7.17	hg:local	corollary	Ledger.Lift.prod_error	ProductError	lean/ProductError.lean
+7	7.17	hg:local	corollary	Ledger.Lift.map_bound	MapError	lean/MapError.lean
+7	7.17	hg:local	corollary	Ledger.Lift.map_close	MapError	lean/MapError.lean
+7	7.18	hg:pay	lemma	Ledger.Counts.vector	GradeCounters	lean/GradeCounters.lean
+7	7.18	hg:pay	lemma	Ledger.Counts.price	PositiveCounts	lean/PositiveCounts.lean
+7	7.18	hg:pay	lemma	Ledger.finite_balanced	GradeGrouping	lean/GradeGrouping.lean
+7	7.18	hg:pay	lemma	Ledger.Rated.group	GradeGrouping	lean/GradeGrouping.lean
+7	7.18	hg:pay	lemma	Ledger.sim_of_prices	UnitCosts	lean/UnitCosts.lean
+7	7.18	hg:pay	lemma	Ledger.Affordable.level	UnitCosts	lean/UnitCosts.lean
+7	7.18	hg:pay	lemma	Ledger.Prepared.restore	UnitBatches	lean/UnitBatches.lean
+7	7.18	hg:pay	lemma	Ledger.Affordable.prepared	UnitBatches	lean/UnitBatches.lean
+7	7.19	hg:repeat	lemma	Ledger.Lift.integer_factors	IntegerFactors	lean/IntegerFactors.lean
+7	7.19	hg:repeat	lemma	Ledger.Lift.visible_map	VisibleMap	lean/VisibleMap.lean
+7	7.19	hg:repeat	lemma	Ledger.Lift.repeat_eq	PowerMap	lean/PowerMap.lean
+7	7.19	hg:repeat	lemma	Ledger.Lift.fixed_costs	FixedCosts	lean/FixedCosts.lean
+7	7.19	hg:repeat	lemma	Ledger.Lift.divisible_pow	IntegralMaps	lean/IntegralMaps.lean
+7	7.19	hg:repeat	lemma	Ledger.Lift.available_plenty	RepeatedLetter	lean/RepeatedLetter.lean
+7	7.19	hg:repeat	lemma	Ledger.Lift.ready	UniformLetters	lean/UniformLetters.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Below.price	PriceDescent	lean/PriceDescent.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Below.expand	ContractedGrade	lean/ContractedGrade.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Kernels.lifted	KernelCounting	lean/KernelCounting.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Slice.expand	SliceExpansion	lean/SliceExpansion.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Slice.round	SliceRounding	lean/SliceRounding.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Slice.branch	SliceBranch	lean/SliceBranch.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Block.primary	PrimaryControl	lean/PrimaryControl.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Block.long	LongBlock	lean/LongBlock.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Block.short	ShortBlock	lean/ShortBlock.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Model.join	TraceWords	lean/TraceWords.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Plenty.repeated	LetterEstimates	lean/LetterEstimates.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Uniform.long	UniformLists	lean/UniformLists.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Uniform.short	UniformLists	lean/UniformLists.lean
+7	7.20	hg:branches	proposition	Ledger.Lift.Ready.full	CommonTrace	lean/CommonTrace.lean
+7	7.21	hg:prune	proposition	Ledger.Lift.Multiple.trace	TraceDivisibility	lean/TraceDivisibility.lean
+7	7.21	hg:prune	proposition	Ledger.Lift.Spectrum.fit	PruneGrades	lean/PruneGrades.lean
+7	7.21	hg:prune	proposition	Ledger.Lift.Branch.secondary	SecondaryFits	lean/SecondaryFits.lean
+7	7.21	hg:prune	proposition	Ledger.Lift.Branch.principal	PrincipalFits	lean/PrincipalFits.lean
+7	7.21	hg:prune	proposition	Ledger.Lift.Adequate.drop	BranchPruning	lean/BranchPruning.lean
+7	7.21	hg:prune	proposition	Ledger.Lift.Branch.fit	BranchPruning	lean/BranchPruning.lean
+7	7.21	hg:prune	proposition	Ledger.Lift.Errors.scalar	ScalarLift	lean/ScalarLift.lean
+7	7.21	hg:prune	proposition	Ledger.Lift.Model.fit	ScalarLift	lean/ScalarLift.lean
+7	7.21	hg:prune	proposition	Ledger.Lift.Ready.refit	WordFits	lean/WordFits.lean
+7		ch:hg	text	Ledger.Layer	PriceLayers	lean/PriceLayers.lean
+7		ch:hg	text	Ledger.Shred	PriceLayers	lean/PriceLayers.lean
+7		ch:hg	text	Ledger.Stretch	SupplyBudgets	lean/SupplyBudgets.lean
+7		ch:hg	text	Ledger.Backed	SupplyBudgets	lean/SupplyBudgets.lean
+7		ch:hg	text	Ledger.Lift.first_comparison	FirstComparison	lean/FirstComparison.lean
+7		ch:hg	text	Ledger.Lift.Fit.round	FinalRounding	lean/FinalRounding.lean
+7		ch:hg	text	Ledger.Lift.Refit.apply	RefineSimulation	lean/RefineSimulation.lean
+7		ch:hg	text	Ledger.Lift.use_affordable	UseAffordable	lean/UseAffordable.lean
+8	8.1	nc:main	theorem	SumProductProof.no_crossing	CrossingProof.NoCrossing	lean/CrossingProof/NoCrossing.lean
+8	8.2	nc:replace	theorem	SumProductProof.Patch.initial	CrossingProof.PlaceGraph	lean/CrossingProof/PlaceGraph.lean
+8	8.2	nc:replace	theorem	SumProductProof.Patch.Polygon.straighten	CrossingProof.Straight	lean/CrossingProof/Straight.lean
+8	8.2	nc:replace	theorem	SumProductProof.Patch.Polygon.Approx.exact_table	CrossingProof.ExactTable	lean/CrossingProof/ExactTable.lean
+8	8.2	nc:replace	theorem	SumProductProof.Patch.check_ports	CrossingProof.PortFilter	lean/CrossingProof/PortFilter.lean
+8	8.2	nc:replace	theorem	SumProductProof.patch_of_crossing	CrossingProof.BoundedGraph	lean/CrossingProof/BoundedGraph.lean
+8	8.3	nc:span	lemma	SumProductProof.Patch.max_rows	CrossingProof.ShortSpans	lean/CrossingProof/ShortSpans.lean
+8	8.3	nc:span	lemma	SumProductProof.Patch.signed_basis	CrossingProof.BasisRows	lean/CrossingProof/BasisRows.lean
+8	8.3	nc:span	lemma	SumProductProof.Patch.signed_family	CrossingProof.SliceValues	lean/CrossingProof/SliceValues.lean
+8	8.3	nc:span	lemma	SumProductProof.Patch.spanning	CrossingProof.SliceValues	lean/CrossingProof/SliceValues.lean
+8	8.3	nc:span	lemma	SumProductProof.Patch.Network.Joint.eval_graft	CrossingProof.GraftTable	lean/CrossingProof/GraftTable.lean
+8	8.3	nc:span	lemma	SumProductProof.Patch.Decoder.leaf	CrossingProof.ReadCut	lean/CrossingProof/ReadCut.lean
+8	8.3	nc:span	lemma	SumProductProof.Patch.Decoder.fork	CrossingProof.ReadChildren	lean/CrossingProof/ReadChildren.lean
+8	8.3	nc:span	lemma	SumProductProof.Patch.Decoder.finish	CrossingProof.ReadRoot	lean/CrossingProof/ReadRoot.lean
+8	8.3	nc:span	lemma	SumProductProof.Patch.Thin.fork	CrossingProof.DecodeSlices	lean/CrossingProof/DecodeSlices.lean
+8	8.3	nc:span	lemma	SumProductProof.Patch.Thin.expand	CrossingProof.DecodeSlices	lean/CrossingProof/DecodeSlices.lean
+8	8.4	nc:narrow	lemma	SumProductProof.Patch.Web.rect	CrossingProof.CutIndex	lean/CrossingProof/CutIndex.lean
+8	8.4	nc:narrow	lemma	SumProductProof.Patch.thin_cut_bound	CrossingProof.CutIndex	lean/CrossingProof/CutIndex.lean
+8	8.4	nc:narrow	lemma	SumProductProof.Patch.Polygon.Small.cut	CrossingProof.ChordTable	lean/CrossingProof/ChordTable.lean
+8	8.4	nc:narrow	lemma	SumProductProof.Patch.Polygon.Small.interval_span	CrossingProof.NarrowCuts	lean/CrossingProof/NarrowCuts.lean
+8	8.4	nc:narrow	lemma	SumProductProof.Patch.Allowed.split	CrossingProof.Triangulation	lean/CrossingProof/Triangulation.lean
+8	8.4	nc:narrow	lemma	SumProductProof.Patch.triangulate	CrossingProof.Triangulation	lean/CrossingProof/Triangulation.lean
+8	8.4	nc:narrow	lemma	SumProductProof.Patch.Polygon.Small.thin	CrossingProof.NarrowCuts	lean/CrossingProof/NarrowCuts.lean
+8	8.4	nc:narrow	lemma	SumProductProof.Patch.Polygon.Approx.leaf	CrossingProof.Branches	lean/CrossingProof/Branches.lean
+8	8.5	nc:straight	lemma	SumProductProof.Patch.energy_le	CrossingProof.ChordTable	lean/CrossingProof/ChordTable.lean
+8	8.5	nc:straight	lemma	SumProductProof.Patch.Quad.drop	CrossingProof.Quadrilateral	lean/CrossingProof/Quadrilateral.lean
+8	8.5	nc:straight	lemma	SumProductProof.Patch.Polygon.Spot.child	CrossingProof.Uncross	lean/CrossingProof/Uncross.lean
+8	8.5	nc:straight	lemma	SumProductProof.Patch.Polygon.Approx.join	CrossingProof.Branches	lean/CrossingProof/Branches.lean
+8	8.5	nc:straight	lemma	SumProductProof.Patch.Polygon.Spot.replace	CrossingProof.OneStep	lean/CrossingProof/OneStep.lean
+8	8.5	nc:straight	lemma	SumProductProof.Patch.Polygon.descent	CrossingProof.Descent	lean/CrossingProof/Descent.lean
+8	8.5	nc:straight	lemma	SumProductProof.Patch.Polygon.straighten	CrossingProof.Straight	lean/CrossingProof/Straight.lean
+8	8.6	nc:arcs	lemma	SumProductProof.Map.order_boundary	CrossingProof.RouteBoundary	lean/CrossingProof/RouteBoundary.lean
+8	8.6	nc:arcs	lemma	SumProductProof.Map.Minor.contraction	CrossingProof.Contraction	lean/CrossingProof/Contraction.lean
+8	8.6	nc:arcs	lemma	SumProductProof.Map.Euler.face_values	CrossingProof.FaceGradient	lean/CrossingProof/FaceGradient.lean
+8	8.6	nc:arcs	lemma	SumProductProof.Map.Euler.euler_bound	CrossingProof.SurfaceCount	lean/CrossingProof/SurfaceCount.lean
+8	8.6	nc:arcs	lemma	SumProductProof.Map.Limited.arcs_le	CrossingProof.EulerMinor	lean/CrossingProof/EulerMinor.lean
+8	8.6	nc:arcs	lemma	SumProductProof.Map.Limited.sparse	CrossingProof.EulerMinor	lean/CrossingProof/EulerMinor.lean
+8	8.7	nc:sep	lemma	SumProductProof.Separator.Step.load_le	CrossingProof.MergeSize	lean/CrossingProof/MergeSize.lean
+8	8.7	nc:sep	lemma	SumProductProof.Separator.Step.progress	CrossingProof.RoundGain	lean/CrossingProof/RoundGain.lean
+8	8.7	nc:sep	lemma	SumProductProof.Separator.iterates	CrossingProof.Iteration	lean/CrossingProof/Iteration.lean
+8	8.7	nc:sep	lemma	SumProductProof.Separator.growth	CrossingProof.RoundCount	lean/CrossingProof/RoundCount.lean
+8	8.7	nc:sep	lemma	SumProductProof.Separator.heavy_quantile	CrossingProof.Coverage	lean/CrossingProof/Coverage.lean
+8	8.7	nc:sep	lemma	SumProductProof.Separator.Round.solved	CrossingProof.OneRound	lean/CrossingProof/OneRound.lean
+8	8.7	nc:sep	lemma	SumProductProof.Separator.Round.step	CrossingProof.OneRound	lean/CrossingProof/OneRound.lean
+8	8.7	nc:sep	lemma	SumProductProof.Separator.certificate	CrossingProof.AllRounds	lean/CrossingProof/AllRounds.lean
+8	8.7	nc:sep	lemma	SumProductProof.Separator.Fast.polynomial_partition	CrossingProof.PartitionCost	lean/CrossingProof/PartitionCost.lean
+8	8.8	nc:paneltest	lemma	SumProductProof.Map.Euler.Net.edge_rank	CrossingProof.EdgeRank	lean/CrossingProof/EdgeRank.lean
+8	8.8	nc:paneltest	lemma	SumProductProof.Map.Euler.Net.criterion	CrossingProof.EulerEquality	lean/CrossingProof/EulerEquality.lean
+8	8.8	nc:paneltest	lemma	SumProductProof.Map.Euler.Net.face_rank	CrossingProof.FaceRank	lean/CrossingProof/FaceRank.lean
+8	8.8	nc:paneltest	lemma	SumProductProof.Map.Euler.Net.criterion_local	CrossingProof.FaceRank	lean/CrossingProof/FaceRank.lean
+8	8.8	nc:paneltest	lemma	SumProductProof.Map.Euler.Runs.unique	CrossingProof.FaceLabels	lean/CrossingProof/FaceLabels.lean
+8	8.8	nc:paneltest	lemma	SumProductProof.Map.Euler.Runs.Ordered.count	CrossingProof.TerminalCount	lean/CrossingProof/TerminalCount.lean
+8	8.8	nc:paneltest	lemma	SumProductProof.PanelChecker.panel_iff	CrossingProof.PanelCriteria	lean/CrossingProof/PanelCriteria.lean
+8	8.8	nc:paneltest	lemma	SumProductProof.PanelChecker.card	CrossingProof.PanelAlphabet	lean/CrossingProof/PanelAlphabet.lean
+8	8.8	nc:paneltest	lemma	SumProductProof.PanelChecker.fill_sound	CrossingProof.PanelVerification	lean/CrossingProof/PanelVerification.lean
+8	8.8	nc:paneltest	lemma	SumProductProof.PanelChecker.fill_unique	CrossingProof.PanelVerification	lean/CrossingProof/PanelVerification.lean
+8	8.8	nc:paneltest	lemma	SumProductProof.PanelCert.rooted	CrossingProof.PanelCert	lean/CrossingProof/PanelCert.lean
+8	8.8	nc:paneltest	lemma	SumProductProof.Map.Panel.sparse	CrossingProof.Panel	lean/CrossingProof/Panel.lean
+8	8.9	nc:sub	lemma	SumProductProof.Map.order_boundary	CrossingProof.RouteBoundary	lean/CrossingProof/RouteBoundary.lean
+8	8.9	nc:sub	lemma	SumProductProof.Window.glue_preconn_iff	CrossingProof.WindowGlue	lean/CrossingProof/WindowGlue.lean
+8	8.9	nc:sub	lemma	SumProductProof.Window.glue_subs	CrossingProof.Substitute	lean/CrossingProof/Substitute.lean
+8	8.10	nc:integer	theorem	SumProductProof.sharp_compression	CrossingProof.IntegerCompression	lean/CrossingProof/IntegerCompression.lean
+8	8.10	nc:integer	theorem	SumProductProof.patch_compression	CrossingProof.IntegerCompression	lean/CrossingProof/IntegerCompression.lean
+8	8.10	nc:integer	theorem	SumProductProof.Grammar.Params.Plan.iterate	CrossingProof.InductPanel	lean/CrossingProof/InductPanel.lean
+8	8.10	nc:integer	theorem	SumProductProof.Grammar.Params.Plan.finish	CrossingProof.FinishPanel	lean/CrossingProof/FinishPanel.lean
+8	8.11	nc:compression	corollary	SumProductProof.panel_compression	CrossingProof.PanelCompression	lean/CrossingProof/PanelCompression.lean
+8	8.11	nc:compression	corollary	SumProductProof.Grammar.real_parameters	CrossingProof.FamilyEstimate	lean/CrossingProof/FamilyEstimate.lean
+8	8.11	nc:compression	corollary	SumProductProof.Grammar.encode_sharp	CrossingProof.AcceptedCodes	lean/CrossingProof/AcceptedCodes.lean
+8	8.11	nc:compression	corollary	SumProductProof.Grammar.Encoded.allowed_iff	CrossingProof.AcceptedCodes	lean/CrossingProof/AcceptedCodes.lean
+8	8.11	nc:compression	corollary	SumProductProof.Grammar.block_room	CrossingProof.RecordWidth	lean/CrossingProof/RecordWidth.lean
+8	8.11	nc:compression	corollary	SumProductProof.Scale.power_input	CrossingProof.RealWidth	lean/CrossingProof/RealWidth.lean
+8	8.11	nc:compression	corollary	SumProductProof.Scale.power_output	CrossingProof.RealWidth	lean/CrossingProof/RealWidth.lean
+8	8.12	nc:reset	lemma	SumProductProof.Kit.assembly	CrossingProof.AssemblyProperties	lean/CrossingProof/AssemblyProperties.lean
+8	8.12	nc:reset	lemma	SumProductProof.Kit.must_root	CrossingProof.AssemblyProperties	lean/CrossingProof/AssemblyProperties.lean
+8	8.12	nc:reset	lemma	SumProductProof.Grammar.Init.uniform	CrossingProof.FixedPanel	lean/CrossingProof/FixedPanel.lean
+8	8.12	nc:reset	lemma	SumProductProof.Grammar.Init.states_of_rows	CrossingProof.InitialStates	lean/CrossingProof/InitialStates.lean
+8	8.12	nc:reset	lemma	SumProductProof.Grammar.Init.bundle	CrossingProof.InitialProduct	lean/CrossingProof/InitialProduct.lean
+8	8.12	nc:reset	lemma	SumProductProof.Grammar.Init.budgeted	CrossingProof.InitialProduct	lean/CrossingProof/InitialProduct.lean
+8	8.12	nc:reset	lemma	SumProductProof.Kit.Refines.bijective	CrossingProof.ExactRefinement	lean/CrossingProof/ExactRefinement.lean
+8	8.12	nc:reset	lemma	SumProductProof.Kit.Refines.value	CrossingProof.ExactRefinement	lean/CrossingProof/ExactRefinement.lean
+8	8.12	nc:reset	lemma	SumProductProof.Grammar.reset	CrossingProof.Refresh	lean/CrossingProof/Refresh.lean
+8	8.12	nc:reset	lemma	SumProductProof.Deck.bundle_eq	CrossingProof.BundleFiber	lean/CrossingProof/BundleFiber.lean
+8	8.12	nc:reset	lemma	SumProductProof.Grammar.Budgeted.on_deck	CrossingProof.BundleFiber	lean/CrossingProof/BundleFiber.lean
+8	8.13	nc:choices	lemma	SumProductProof.Window.factor	CrossingProof.ContractWindows	lean/CrossingProof/ContractWindows.lean
+8	8.13	nc:choices	lemma	SumProductProof.Window.deck_factor	CrossingProof.ContractWindows	lean/CrossingProof/ContractWindows.lean
+8	8.13	nc:choices	lemma	SumProductProof.Grammar.Params.cooled_bounds	CrossingProof.RetainPart	lean/CrossingProof/RetainPart.lean
+8	8.13	nc:choices	lemma	SumProductProof.Grammar.Params.fresh_bounds	CrossingProof.RenewPart	lean/CrossingProof/RenewPart.lean
+8	8.13	nc:choices	lemma	SumProductProof.Grammar.Params.alternatives	CrossingProof.ChoosePatches	lean/CrossingProof/ChoosePatches.lean
+8	8.13	nc:choices	lemma	SumProductProof.Grammar.Params.Correct.factor_old	CrossingProof.TableSize	lean/CrossingProof/TableSize.lean
+8	8.13	nc:choices	lemma	SumProductProof.Grammar.Params.Correct.factor_alt	CrossingProof.TableSize	lean/CrossingProof/TableSize.lean
+8	8.13	nc:choices	lemma	SumProductProof.Grammar.Params.Correct.factor_count	CrossingProof.TableSize	lean/CrossingProof/TableSize.lean
+8	8.14	nc:store	lemma	SumProductProof.Grammar.Zipper.flat_pack	CrossingProof.WholeCopies	lean/CrossingProof/WholeCopies.lean
+8	8.14	nc:store	lemma	SumProductProof.Grammar.Zipper.pack_flat	CrossingProof.WholeCopies	lean/CrossingProof/WholeCopies.lean
+8	8.14	nc:store	lemma	SumProductProof.Grammar.CutDeck.unique	CrossingProof.UniqueParts	lean/CrossingProof/UniqueParts.lean
+8	8.14	nc:store	lemma	SumProductProof.Grammar.CutDeck.exhibit	CrossingProof.FixedWiring	lean/CrossingProof/FixedWiring.lean
+8	8.14	nc:store	lemma	SumProductProof.Grammar.CutDeck.Catalog.sound	CrossingProof.NewAssembly	lean/CrossingProof/NewAssembly.lean
+8	8.14	nc:store	lemma	SumProductProof.Grammar.CutDeck.Catalog.injective	CrossingProof.ChoiceBijection	lean/CrossingProof/ChoiceBijection.lean
+8	8.14	nc:store	lemma	SumProductProof.Grammar.CutDeck.Catalog.surj	CrossingProof.ChoiceBijection	lean/CrossingProof/ChoiceBijection.lean
+8	8.14	nc:store	lemma	SumProductProof.Grammar.CutDeck.Catalog.weight	CrossingProof.ChoiceTotals	lean/CrossingProof/ChoiceTotals.lean
+8	8.14	nc:store	lemma	SumProductProof.Grammar.Params.Correct.charge_bound	CrossingProof.UpdatedCharge	lean/CrossingProof/UpdatedCharge.lean
+8	8.14	nc:store	lemma	SumProductProof.Grammar.Params.Correct.well	CrossingProof.UpdatedWell	lean/CrossingProof/UpdatedWell.lean
+8	8.15	nc:clipprod	lemma	SumProductProof.factor_bounds	CrossingProof.LowFactor	lean/CrossingProof/LowFactor.lean
+8	8.15	nc:clipprod	lemma	SumProductProof.low_set_cost	CrossingProof.DeepTerms	lean/CrossingProof/DeepTerms.lean
+8	8.15	nc:clipprod	lemma	SumProductProof.too_deep	CrossingProof.DeepTerms	lean/CrossingProof/DeepTerms.lean
+8	8.15	nc:clipprod	lemma	SumProductProof.clip_prod	CrossingProof.Clipping	lean/CrossingProof/Clipping.lean
+8	8.15	nc:clipprod	lemma	SumProductProof.Clip.high_bound	CrossingProof.ClipRange	lean/CrossingProof/ClipRange.lean
+8	8.15	nc:clipprod	lemma	SumProductProof.Clip.lower	CrossingProof.ClipRange	lean/CrossingProof/ClipRange.lean
+8	8.15	nc:clipprod	lemma	SumProductProof.Grammar.Params.accept_sum	CrossingProof.Tariffs	lean/CrossingProof/Tariffs.lean
+8	8.15	nc:clipprod	lemma	SumProductProof.Grammar.Params.exponent_sum	CrossingProof.Tariffs	lean/CrossingProof/Tariffs.lean
+8	8.16	nc:pround	lemma	SumProductProof.Grammar.Ready.count	CrossingProof.StructuralCount	lean/CrossingProof/StructuralCount.lean
+8	8.16	nc:pround	lemma	SumProductProof.Grammar.Params.joint_value	CrossingProof.JointWeight	lean/CrossingProof/JointWeight.lean
+8	8.16	nc:pround	lemma	SumProductProof.Grammar.Params.joint_shrink	CrossingProof.JointVolume	lean/CrossingProof/JointVolume.lean
+8	8.16	nc:pround	lemma	SumProductProof.Grammar.Step.fiber	CrossingProof.TupleEstimate	lean/CrossingProof/TupleEstimate.lean
+8	8.16	nc:pround	lemma	SumProductProof.Grammar.Step.budgeted	CrossingProof.TupleLimit	lean/CrossingProof/TupleLimit.lean
+8	8.16	nc:pround	lemma	SumProductProof.Grammar.Step.bounds	CrossingProof.TupleLimit	lean/CrossingProof/TupleLimit.lean
+8	8.16	nc:pround	lemma	SumProductProof.Grammar.Step.near	CrossingProof.PanelRound	lean/CrossingProof/PanelRound.lean
+8	8.17	nc:host	lemma	SumProductProof.universal_host	CrossingProof.UniversalHost	lean/CrossingProof/UniversalHost.lean
+8	8.17	nc:host	lemma	SumProductProof.Host.diagonal	CrossingProof.UniversalHost	lean/CrossingProof/UniversalHost.lean
+8	8.17	nc:host	lemma	SumProductProof.Host.verifier_count	CrossingProof.UniversalHost	lean/CrossingProof/UniversalHost.lean
+8	8.17	nc:host	lemma	SumProductProof.Host.val_eq_one_add	CrossingProof.PinEvaluation	lean/CrossingProof/PinEvaluation.lean
+8	8.17	nc:host	lemma	SumProductProof.Soup.val_by_pin	CrossingProof.PinEvaluation	lean/CrossingProof/PinEvaluation.lean
+8	8.17	nc:host	lemma	SumProductProof.Scale.host_powers	CrossingProof.NumericalHost	lean/CrossingProof/NumericalHost.lean
+8	8.17	nc:host	lemma	SumProductProof.Host.Fast.joint	CrossingProof.NumericalHost	lean/CrossingProof/NumericalHost.lean
+8	8.17	nc:host	lemma	SumProductProof.Host.Fast.three	CrossingProof.NumericalHost	lean/CrossingProof/NumericalHost.lean
+8	8.18	nc:memory	lemma	SumProductProof.CircuitBook.trace	CrossingProof.ReadRequests	lean/CrossingProof/ReadRequests.lean
+8	8.18	nc:memory	lemma	SumProductProof.CircuitBook.table_iff	CrossingProof.ReadRequests	lean/CrossingProof/ReadRequests.lean
+8	8.18	nc:memory	lemma	SumProductProof.Host.width_bound	CrossingProof.QueryBudget	lean/CrossingProof/QueryBudget.lean
+8	8.18	nc:memory	lemma	SumProductProof.Host.control_size	CrossingProof.QueryBudget	lean/CrossingProof/QueryBudget.lean
+8	8.18	nc:memory	lemma	SumProductProof.Host.Sim.test_legal	CrossingProof.SeatLicense	lean/CrossingProof/SeatLicense.lean
+8	8.18	nc:memory	lemma	SumProductProof.Host.Sim.exists_session	CrossingProof.SeatLicense	lean/CrossingProof/SeatLicense.lean
+8	8.18	nc:memory	lemma	SumProductProof.Host.Sim.Session.accepted	CrossingProof.SeatLicense	lean/CrossingProof/SeatLicense.lean
+8	8.18	nc:memory	lemma	SumProductProof.Host.fast_packet	CrossingProof.SeatBounds	lean/CrossingProof/SeatBounds.lean
+8	8.19	nc:plans	lemma	SumProductProof.Slots.exists_sorted	CrossingProof.SortedSlots	lean/CrossingProof/SortedSlots.lean
+8	8.19	nc:plans	lemma	SumProductProof.Slots.unique	CrossingProof.SortedSlots	lean/CrossingProof/SortedSlots.lean
+8	8.19	nc:plans	lemma	SumProductProof.Host.Sim.Session.admissible_plans	CrossingProof.PinnedRows	lean/CrossingProof/PinnedRows.lean
+8	8.19	nc:plans	lemma	SumProductProof.Host.Sim.Session.score_pinCounts	CrossingProof.PinnedRows	lean/CrossingProof/PinnedRows.lean
+8	8.19	nc:plans	lemma	SumProductProof.Host.balance_pid	CrossingProof.AddressTotals	lean/CrossingProof/AddressTotals.lean
+8	8.19	nc:plans	lemma	SumProductProof.Host.hits_bound	CrossingProof.AddressTotals	lean/CrossingProof/AddressTotals.lean
+8	8.19	nc:plans	lemma	SumProductProof.Host.permitted_iff	CrossingProof.PostingTest	lean/CrossingProof/PostingTest.lean
+8	8.19	nc:plans	lemma	SumProductProof.Host.admissible_iff	CrossingProof.PostingTest	lean/CrossingProof/PostingTest.lean
+8	8.20	nc:network	lemma	SumProductProof.Bitonic.merge_circle	CrossingProof.ThresholdSort	lean/CrossingProof/ThresholdSort.lean
+8	8.20	nc:network	lemma	SumProductProof.Bitonic.monotone	CrossingProof.ThresholdSort	lean/CrossingProof/ThresholdSort.lean
+8	8.20	nc:network	lemma	SumProductProof.Bitonic.fixed	CrossingProof.ThresholdSort	lean/CrossingProof/ThresholdSort.lean
+8	8.20	nc:network	lemma	SumProductProof.Bitonic.layers_sort	CrossingProof.LayerSort	lean/CrossingProof/LayerSort.lean
+8	8.20	nc:network	lemma	SumProductProof.Host.sorter_depth	CrossingProof.NetSort	lean/CrossingProof/NetSort.lean
+8	8.20	nc:network	lemma	SumProductProof.Host.sorted_iff	CrossingProof.NetSort	lean/CrossingProof/NetSort.lean
+8	8.20	nc:network	lemma	SumProductProof.Host.shift_output	CrossingProof.RippleNetwork	lean/CrossingProof/RippleNetwork.lean
+8	8.20	nc:network	lemma	SumProductProof.Host.Cargo.check_iff	CrossingProof.RunCertificate	lean/CrossingProof/RunCertificate.lean
+8	8.20	nc:network	lemma	SumProductProof.Host.Cargo.fast_cert	CrossingProof.RunBudget	lean/CrossingProof/RunBudget.lean
+8	8.20	nc:network	lemma	SumProductProof.Host.passed_iff	CrossingProof.LocalState	lean/CrossingProof/LocalState.lean
+8	8.20	nc:network	lemma	SumProductProof.Host.fast_state	CrossingProof.StateSize	lean/CrossingProof/StateSize.lean
+8	8.20	nc:network	lemma	SumProductProof.Host.length_ok	CrossingProof.StateSize	lean/CrossingProof/StateSize.lean
+8	8.20	nc:network	lemma	SumProductProof.Host.test_pass	CrossingProof.StateSize	lean/CrossingProof/StateSize.lean
+8	8.21	nc:array	lemma	SumProductProof.First.display	CrossingProof.SignalDisplay	lean/CrossingProof/SignalDisplay.lean
+8	8.21	nc:array	lemma	SumProductProof.First.Display.recover	CrossingProof.MatrixInverse	lean/CrossingProof/MatrixInverse.lean
+8	8.21	nc:array	lemma	SumProductProof.First.row_formula	CrossingProof.RowFlux	lean/CrossingProof/RowFlux.lean
+8	8.21	nc:array	lemma	SumProductProof.First.disk_array	CrossingProof.DiskArray	lean/CrossingProof/DiskArray.lean
+8	8.21	nc:array	lemma	SumProductProof.First.Display.eval	CrossingProof.TileEvaluation	lean/CrossingProof/TileEvaluation.lean
+8	8.21	nc:array	lemma	SumProductProof.First.circuit_panel	CrossingProof.CircuitPanel	lean/CrossingProof/CircuitPanel.lean
+8	8.22	nc:phaseA	lemma	SumProductProof.first_compression	CrossingProof.FirstCompression	lean/CrossingProof/FirstCompression.lean
+8	8.22	nc:phaseA	lemma	SumProductProof.first_formatted	CrossingProof.SecondCompression	lean/CrossingProof/SecondCompression.lean
+8	8.22	nc:phaseA	lemma	SumProductProof.First.panel_of_host	CrossingProof.HostPanel	lean/CrossingProof/HostPanel.lean
+8	8.22	nc:phaseA	lemma	SumProductProof.Scale.evaluate_settings	CrossingProof.Synchronized	lean/CrossingProof/Synchronized.lean
+8	8.22	nc:phaseA	lemma	SumProductProof.First.joint_error	CrossingProof.JointError	lean/CrossingProof/JointError.lean
+8	8.22	nc:phaseA	lemma	SumProductProof.First.Annotation.exact_sum	CrossingProof.SignedIdentity	lean/CrossingProof/SignedIdentity.lean
+8	8.22	nc:phaseA	lemma	SumProductProof.First.small_rows	CrossingProof.SparseGuarantee	lean/CrossingProof/SparseGuarantee.lean
+8	8.22	nc:phaseA	lemma	SumProductProof.Soup.Brief.budget	CrossingProof.TotalCircuit	lean/CrossingProof/TotalCircuit.lean
+8	8.22	nc:phaseA	lemma	SumProductProof.Soup.Brief.bounded	CrossingProof.PaddedCircuit	lean/CrossingProof/PaddedCircuit.lean
+8	8.23	nc:gpanel	lemma	SumProductProof.Second.Book.summary_of	CrossingProof.GroupSummary	lean/CrossingProof/GroupSummary.lean
+8	8.23	nc:gpanel	lemma	SumProductProof.Second.Book.reports_unique	CrossingProof.GroupSummary	lean/CrossingProof/GroupSummary.lean
+8	8.23	nc:gpanel	lemma	SumProductProof.Second.Book.word_inj	CrossingProof.SummaryCode	lean/CrossingProof/SummaryCode.lean
+8	8.23	nc:gpanel	lemma	SumProductProof.Second.Book.term_pos	CrossingProof.SummaryCode	lean/CrossingProof/SummaryCode.lean
+8	8.23	nc:gpanel	lemma	SumProductProof.Second.Book.term_le	CrossingProof.SummaryCode	lean/CrossingProof/SummaryCode.lean
+8	8.23	nc:gpanel	lemma	SumProductProof.Second.Book.pass_test	CrossingProof.VerifyGuesses	lean/CrossingProof/VerifyGuesses.lean
+8	8.23	nc:gpanel	lemma	SumProductProof.Second.Book.witness_fast	CrossingProof.VerifyGuesses	lean/CrossingProof/VerifyGuesses.lean
+8	8.23	nc:gpanel	lemma	SumProductProof.Second.Book.build_panel	CrossingProof.GroupPanels	lean/CrossingProof/GroupPanels.lean
+8	8.23	nc:gpanel	lemma	SumProductProof.Second.Book.panels	CrossingProof.GroupPanels	lean/CrossingProof/GroupPanels.lean
+8	8.24	nc:profile	lemma	SumProductProof.Second.Book.profile_identity	CrossingProof.FamilySum	lean/CrossingProof/FamilySum.lean
+8	8.24	nc:profile	lemma	SumProductProof.Second.Book.profile_count	CrossingProof.ProfileCount	lean/CrossingProof/ProfileCount.lean
+8	8.24	nc:profile	lemma	SumProductProof.Second.Book.ports	CrossingProof.LibraryBudget	lean/CrossingProof/LibraryBudget.lean
+8	8.24	nc:profile	lemma	SumProductProof.Second.Book.error_room	CrossingProof.LibraryBudget	lean/CrossingProof/LibraryBudget.lean
+8	8.24	nc:profile	lemma	SumProductProof.Second.stages	CrossingProof.SecondStage	lean/CrossingProof/SecondStage.lean
+8	8.24	nc:profile	lemma	SumProductProof.Second.Stage.approximate	CrossingProof.SecondStage	lean/CrossingProof/SecondStage.lean
+8	8.25	nc:phaseB	lemma	SumProductProof.second_compression	CrossingProof.SecondCompression	lean/CrossingProof/SecondCompression.lean
+8	8.25	nc:phaseB	lemma	SumProductProof.Second.Book.chain_unique	CrossingProof.UniqueChain	lean/CrossingProof/UniqueChain.lean
+8	8.25	nc:phaseB	lemma	SumProductProof.Second.Book.recover_pages	CrossingProof.PageRecovery	lean/CrossingProof/PageRecovery.lean
+8	8.25	nc:phaseB	lemma	SumProductProof.Second.Stage.restore	CrossingProof.ExactTiles	lean/CrossingProof/ExactTiles.lean
+8	8.25	nc:phaseB	lemma	SumProductProof.Second.Stage.inside_iff	CrossingProof.PageTests	lean/CrossingProof/PageTests.lean
+8	8.25	nc:phaseB	lemma	SumProductProof.Second.Stage.valid_iff	CrossingProof.FullAcceptance	lean/CrossingProof/FullAcceptance.lean
+8	8.25	nc:phaseB	lemma	SumProductProof.Second.Stage.packet_inj	CrossingProof.FullAcceptance	lean/CrossingProof/FullAcceptance.lean
+8	8.25	nc:phaseB	lemma	SumProductProof.Second.Stage.identity	CrossingProof.CompressedIdentity	lean/CrossingProof/CompressedIdentity.lean
+8	8.25	nc:phaseB	lemma	SumProductProof.Second.Stage.near	CrossingProof.CompressedIdentity	lean/CrossingProof/CompressedIdentity.lean
+8	8.25	nc:phaseB	lemma	SumProductProof.Second.Stage.bounded	CrossingProof.HostLimits	lean/CrossingProof/HostLimits.lean
+8		ch:nc	text	SumProductProof.CrossingRule	CrossingStatement	lean/CrossingStatement.lean
+8		ch:nc	text	SumProductProof.Near	CrossingProof.ModuloTwo	lean/CrossingProof/ModuloTwo.lean
+8		ch:nc	text	SumProductProof.Map.partition	CrossingProof.LocalTables	lean/CrossingProof/LocalTables.lean
+8		ch:nc	text	SumProductProof.Patch.clip	CrossingProof.Window	lean/CrossingProof/Window.lean
+8		ch:nc	text	SumProductProof.Patch.terminal_digits	CrossingProof.TailDigits	lean/CrossingProof/TailDigits.lean
+8		ch:nc	text	SumProductProof.Patch.Piece.Bounds.filtered	CrossingProof.PortFilter	lean/CrossingProof/PortFilter.lean
+8		ch:nc	text	SumProductProof.Map.Disk	CrossingProof.Boundary	lean/CrossingProof/Boundary.lean
+8		ch:nc	text	SumProductProof.Map.Limited	CrossingProof.ClosedWords	lean/CrossingProof/ClosedWords.lean
+8		ch:nc	text	SumProductProof.Separator.Fast.polynomial_partition	CrossingProof.PartitionCost	lean/CrossingProof/PartitionCost.lean
+8		ch:nc	text	SumProductProof.PanelChecker.panel_certificate	CrossingProof.LocalPanel	lean/CrossingProof/LocalPanel.lean
+8		ch:nc	text	SumProductProof.Grammar.Params.plan	CrossingProof.PlanExists	lean/CrossingProof/PlanExists.lean
+8		ch:nc	text	SumProductProof.Soup.BoundedData	CrossingProof.BoundedRows	lean/CrossingProof/BoundedRows.lean
+8		ch:nc	text	SumProductProof.Host.fast_state	CrossingProof.StateSize	lean/CrossingProof/StateSize.lean
+8		ch:nc	text	SumProductProof.Host.test_pass	CrossingProof.StateSize	lean/CrossingProof/StateSize.lean
+8		ch:nc	text	SumProductProof.Host.verifier_fast	CrossingProof.ProcessorTable	lean/CrossingProof/ProcessorTable.lean
+8		ch:nc	text	SumProductProof.Host.wire_cases	CrossingProof.CableGluing	lean/CrossingProof/CableGluing.lean
+8		ch:nc	text	SumProductProof.Host.verifier_count	CrossingProof.UniversalHost	lean/CrossingProof/UniversalHost.lean
+8		ch:nc	text	SumProductProof.First.panel_of_host	CrossingProof.HostPanel	lean/CrossingProof/HostPanel.lean
+8		ch:nc	text	SumProductProof.Scale.inject_words	CrossingProof.Synchronized	lean/CrossingProof/Synchronized.lean
+8		ch:nc	text	SumProductProof.First.Library.Trace.recovered	CrossingProof.JobRecovery	lean/CrossingProof/JobRecovery.lean
+8		ch:nc	text	SumProductProof.First.Library.Pages.unique	CrossingProof.PageEdges	lean/CrossingProof/PageEdges.lean
+8		ch:nc	text	SumProductProof.First.Library.Pages.split_area	CrossingProof.ParallelBandBound	lean/CrossingProof/ParallelBandBound.lean
+8		ch:nc	text	SumProductProof.First.Library.Pages.cancel	CrossingProof.ParallelBandBound	lean/CrossingProof/ParallelBandBound.lean
+8		ch:nc	text	SumProductProof.First.Library.Pages.limited	CrossingProof.ParallelBandBound	lean/CrossingProof/ParallelBandBound.lean
+8		ch:nc	text	SumProductProof.Separator.sharp_growth	CrossingProof.SharpGrowth	lean/CrossingProof/SharpGrowth.lean
+8		ch:nc	text	SumProductProof.First.Annotation.send_bijective	CrossingProof.SignedIdentity	lean/CrossingProof/SignedIdentity.lean
+8		ch:nc	text	SumProductProof.First.Annotation.exact_sum	CrossingProof.SignedIdentity	lean/CrossingProof/SignedIdentity.lean
+8		ch:nc	text	SumProductProof.First.crossing_count	CrossingProof.Savings	lean/CrossingProof/Savings.lean
+8		ch:nc	text	SumProductProof.First.leftovers	CrossingProof.Savings	lean/CrossingProof/Savings.lean
+8		ch:nc	text	SumProductProof.Separator.Fast.top_cost	CrossingProof.LinearBudget	lean/CrossingProof/LinearBudget.lean
+8		ch:nc	text	SumProductProof.Separator.Fast.stampLen	CrossingProof.SharpChecker	lean/CrossingProof/SharpChecker.lean
+8		ch:nc	text	SumProductProof.First.Library.row_len	CrossingProof.FullRow	lean/CrossingProof/FullRow.lean
+8		ch:nc	text	SumProductProof.First.Library.row_fast	CrossingProof.FullRow	lean/CrossingProof/FullRow.lean
+8		ch:nc	text	SumProductProof.Second.Book	CrossingProof.SecondBook	lean/CrossingProof/SecondBook.lean
+8		ch:nc	text	SumProductProof.Second.Stage.cell_bits	CrossingProof.TableSizes	lean/CrossingProof/TableSizes.lean
+8		ch:nc	text	SumProductProof.Second.Stage.dye_bits	CrossingProof.TableSizes	lean/CrossingProof/TableSizes.lean
+8		ch:nc	text	SumProductProof.Second.Stage.row_fast	CrossingProof.RowDecoder	lean/CrossingProof/RowDecoder.lean
+8		ch:nc	text	SumProductProof.Second.Stage.coord_len	CrossingProof.RowDecoder	lean/CrossingProof/RowDecoder.lean
+8		ch:nc	text	SumProductProof.Second.Stage.all_run	CrossingProof.CombinedChannels	lean/CrossingProof/CombinedChannels.lean
+8		ch:nc	text	SumProductProof.Second.Stage.all_ext	CrossingProof.CombinedChannels	lean/CrossingProof/CombinedChannels.lean
+8		ch:nc	text	SumProductProof.Second.Stage.threshold_bit	CrossingProof.CombinedChannels	lean/CrossingProof/CombinedChannels.lean
+8		ch:nc	text	SumProductProof.Second.Stage.padded	CrossingProof.HostLimits	lean/CrossingProof/HostLimits.lean
+8		ch:nc	text	SumProductProof.no_crossing	CrossingProof.NoCrossing	lean/CrossingProof/NoCrossing.lean
+8		ch:nc	text	SumProductProof.Scale.by_nat	CrossingProof.PanelScales	lean/CrossingProof/PanelScales.lean
+8		ch:nc	text	SumProductProof.universal_host	CrossingProof.UniversalHost	lean/CrossingProof/UniversalHost.lean
+8		ch:nc	text	SumProductProof.first_formatted	CrossingProof.SecondCompression	lean/CrossingProof/SecondCompression.lean
+8		ch:nc	text	SumProductProof.second_compression	CrossingProof.SecondCompression	lean/CrossingProof/SecondCompression.lean
+A		sec:formal	text	SumProductProof.no_crossing	CrossingProof.NoCrossing	lean/CrossingProof/NoCrossing.lean
+A		sec:formal	text	Ledger.nonTree_independent	NoCrossingBridge	lean/NoCrossingBridge.lean
+A		sec:formal	text	Ledger.real_test_independent	RealTestProof	lean/RealTestProof.lean
+A		sec:formal	text	Ledger.Least.calibrated	GeometricReduction	lean/GeometricReduction.lean
+A		sec:formal	text	Ledger.NonTree.source	GeometricReduction	lean/GeometricReduction.lean
+A		sec:formal	text	source_independent	IndependentSource	lean/IndependentSource.lean
+A		sec:formal	text	DirectResults.sparse	BoardDirectResults	lean/BoardDirectResults.lean
+A		sec:formal	text	DirectResults.short_lists	BoardDirectResults	lean/BoardDirectResults.lean
+A		sec:formal	text	DirectResults.bounds	BoardDirectResults	lean/BoardDirectResults.lean
+A		sec:formal	text	IndependentResults.bounds	IndependentResults	lean/IndependentResults.lean

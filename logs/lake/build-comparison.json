@@ -1,0 +1,19 @@
+{
+  "common": 78040,
+  "direct": 79267,
+  "direct_names_sha256": "c8c628c35e59359c50af8f40b6e8a0de2468f1af5d8c235aaadfa779a0173546",
+  "direct_only": {
+    "_abel": 26,
+    "_proof": 910,
+    "_simp": 265,
+    "match": 26
+  },
+  "lake": 79307,
+  "lake_names_sha256": "345258d6de7d0a2c6b11b9c3e7da45ba5e8e0a4e2db03bc33bb63ab2b6258684",
+  "lake_only": {
+    "_abel": 27,
+    "_proof": 917,
+    "_simp": 297,
+    "match": 26
+  }
+}

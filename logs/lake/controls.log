@@ -1,0 +1,16 @@
+test_bad_header (__main__.ImportTests.test_bad_header) ... ok
+test_compiled_closure (__main__.ImportTests.test_compiled_closure) ... ok
+test_proof_tokens (__main__.ImportTests.test_proof_tokens) ... ok
+test_source_graph (__main__.ImportTests.test_source_graph) ... ok
+test_suspicious_package (__main__.ImportTests.test_suspicious_package) ... ok
+test_transitive_prefix (__main__.ImportTests.test_transitive_prefix) ... ok
+test_unresolved (__main__.ImportTests.test_unresolved) ... ok
+test_unused_module_checked (__main__.ImportTests.test_unused_module_checked) ... ok
+test_axiom_control (__main__.ReportTests.test_axiom_control) ... ok
+test_proof_walk_control (__main__.ReportTests.test_proof_walk_control) ... ok
+test_replay_control (__main__.ReportTests.test_replay_control) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.065s
+
+OK

@@ -1,0 +1,55 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "bytes": 702636637,
+  "declarations_checked": 77545,
+  "executables_sha256": {
+    "lean4export": "8c5d64ba68f4d3a68b3bcb7e1c5f188e35ae573b29470b8d4530a62324c9ddd1",
+    "lean4lean": "449b188535ec10b50457420c8432033a489ce1eeb59418b882cb6130264d085c"
+  },
+  "forbidden_names": 0,
+  "input_digest": "f708cb2b0108633fb5996e77ecee6dfc20be0691f570a4a0269d28c7c48cf5f2",
+  "lines": 13066109,
+  "metadata": {
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean": {
+      "githash": "5045d0056413266e57c625dcd7c365b10e377c52",
+      "version": "4.34.1"
+    }
+  },
+  "mode": "lake",
+  "roots": [
+    "IndependentResults.mixed",
+    "IndependentResults.iterated",
+    "IndependentResults.integers",
+    "IndependentResults.erdos_szemeredi"
+  ],
+  "sha256": "372628f045826ca99f452cc169a6bf69e9662d1df098de55341c60c8840569ef",
+  "status": "PASS",
+  "theorems_verified_present": [
+    "DirectResults.bounds",
+    "DirectResults.short_lists",
+    "DirectResults.sparse",
+    "IndependentResults.bounds",
+    "IndependentResults.erdos_szemeredi",
+    "IndependentResults.integers",
+    "IndependentResults.iterated",
+    "IndependentResults.mixed",
+    "Ledger.Least.calibrated",
+    "Ledger.NonTree.source",
+    "Ledger.nonTree_independent",
+    "Ledger.real_test_independent",
+    "Ledger.trace_transfer",
+    "SumProductProof.no_crossing",
+    "source_independent"
+  ]
+}

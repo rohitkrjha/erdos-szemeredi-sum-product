@@ -1,0 +1,29 @@
+{
+  "additional_names_by_kind": {
+    "recs": 949
+  },
+  "checker_groups": {
+    "axiom": 3,
+    "def": 15810,
+    "inductive": 1289,
+    "opaque": 45,
+    "quot": 1,
+    "thm": 60397
+  },
+  "checker_total": 77545,
+  "export_name_kinds": {
+    "axiom": 3,
+    "ctors": 1417,
+    "def": 15810,
+    "opaque": 45,
+    "quot": 4,
+    "recs": 1291,
+    "thm": 60397,
+    "types": 1289
+  },
+  "export_sha256": "372628f045826ca99f452cc169a6bf69e9662d1df098de55341c60c8840569ef",
+  "exported_names": 80256,
+  "missing": 0,
+  "proof_term_union": 79307,
+  "status": "PASS"
+}
